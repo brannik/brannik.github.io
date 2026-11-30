@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WoW 3.3.5a WeakAuras - Import strings for essential WeakAuras: tracking, alerts, rotation helpers, and UI enhancements for Wrath of the Lich King Classic">
+    <title>WeakAuras - WoW 3.3.5a Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../classes/druid.html">Druid</a></li>
+                        <li><a href="../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../classes/mage.html">Mage</a></li>
+                        <li><a href="../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../classes/priest.html">Priest</a></li>
+                        <li><a href="../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">WeakAuras</span>
+                </nav>
+                <h1>WeakAuras Imports</h1>
+                <p class="page-subtitle">Essential WeakAuras strings for Wrath of the Lich King Classic 3.3.5a</p>
+            </div>
+        </section>
+
+        <section class="wa-install">
+            <div class="container">
+                <div class="install-guide">
+                    <h2>How to Import WeakAuras</h2>
+                    <div class="install-steps">
+                        <div class="step">
+                            <span class="step-num">1</span>
+                            <div>
+                                <h3>Install WeakAuras AddOn</h3>
+                                <p>Download from <a href="https://www.curseforge.com/wow/addons/weakauras" target="_blank">CurseForge</a>, <a href="https://www.wowinterface.com/downloads/info19884-WeakAuras.html" target="_blank">WoWInterface</a>, or via your addon manager</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-num">2</span>
+                            <div>
+                                <h3>Open WeakAuras</h3>
+                                <p>Type <kbd>/wa</kbd> or <kbd>/weakauras</kbd> in chat to open the options panel</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-num">3</span>
+                            <div>
+                                <h3>Import String</h3>
+                                <p>Click "New" → "Import" → Paste the string → Click "Import"</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <span class="step-num">4</span>
+                            <div>
+                                <h3>Configure</h3>
+                                <p>Adjust position, size, and settings in the WeakAuras options as needed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wa-categories">
+            <div class="container">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-tab="general">General / All Classes</button>
+                    <button class="tab-btn" data-tab="boss">Boss Encounters</button>
+                    <button class="tab-btn" data-tab="class">Class Specific</button>
+                    <button class="tab-btn" data-tab="utility">Utility / UI</button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- General -->
+                    <div class="tab-panel active" id="tab-general">
+                        <h2>General WeakAuras (All Classes)</h2>
+                        <div class="wa-grid">
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Cooldown Tracker (Generic)</h3>
+                                    <span class="wa-tag">All Classes</span>
+                                </header>
+                                <p>Track major cooldowns with icons, timers, and glow effects when ready.</p>
+                                <pre><code>d4J... (Generic CD Tracker String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4J... (Generic CD Tracker String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Buff/Debuff Tracker</h3>
+                                    <span class="wa-tag">All Classes</span>
+                                </header>
+                                <p>Customizable aura tracking for important buffs, debuffs, and procs.</p>
+                                <pre><code>d8K... (Aura Tracker String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8K... (Aura Tracker String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Interrupt Alert</h3>
+                                    <span class="wa-tag">All Classes</span>
+                                </header>
+                                <p>Shows when your interrupt is available and target is casting interruptible spell.</p>
+                                <pre><code>d0M... (Interrupt Alert String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0M... (Interrupt Alert String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Defensive Cooldown Tracker</h3>
+                                    <span class="wa-tag">Tanks/All</span>
+                                </header>
+                                <p>Large icons for major defensives with remaining duration and cooldown.</p>
+                                <pre><code>d4N... (Defensive CD String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4N... (Defensive CD String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>External Cooldown Tracker</h3>
+                                    <span class="wa-tag">Healers/Tanks</span>
+                                </header>
+                                <p>Tracks Pain Suppression, Guardian Spirit, Hand of Sac, Ironbark, etc. on you/target.</p>
+                                <pre><code>d8L... (External CD String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8L... (External CD String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Potion/Trinket Reminder</h3>
+                                    <span class="wa-tag">All Classes</span>
+                                </header>
+                                <p>Alerts when combat starts without potion/trinket used, tracks potion cooldown.</p>
+                                <pre><code>d0P... (Potion Reminder String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0P... (Potion Reminder String)">Copy Import String</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Boss Encounters -->
+                    <div class="tab-panel" id="tab-boss">
+                        <h2>Boss Encounter WeakAuras</h2>
+                        <div class="wa-grid">
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Icecrown Citadel - General</h3>
+                                    <span class="wa-tag">ICC</span>
+                                </header>
+                                <p>Raid-wide alerts: Bone Spike, Plague, Mark of the Fallen Champion, etc.</p>
+                                <pre><code>d4Q... (ICC General String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4Q... (ICC General String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>The Lich King (25H)</h3>
+                                    <span class="wa-tag">ICC</span>
+                                </header>
+                                <p>Phase transitions, Defile, Val'kyr, Vile Spirits, Harvest Soul, Infest timers.</p>
+                                <pre><code>d8R... (Lich King String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8R... (Lich King String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Sindragosa</h3>
+                                    <span class="wa-tag">ICC</span>
+                                </header>
+                                <p>Unchained Magic, Instability stacks, Ice Tomb, Frost Beacon, Phase 2 alerts.</p>
+                                <pre><code>d0S... (Sindragosa String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0S... (Sindragosa String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Professor Putricide</h3>
+                                    <span class="wa-tag">ICC</span>
+                                </header>
+                                <p>Malleable Goo, Choking Gas, Unbound Plague, Ooze spawn timers.</p>
+                                <pre><code>d4T... (Putricide String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4T... (Putricide String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Yogg-Saron (0 Lights)</h3>
+                                    <span class="wa-tag">Ulduar</span>
+                                </header>
+                                <p>Sanity tracker, Portal phases, Crusher Tentacles, Brain phases, Malady of the Mind.</p>
+                                <pre><code>d8U... (Yogg-Saron String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8U... (Yogg-Saron String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Mimiron</h3>
+                                    <span class="wa-tag">Ulduar</span>
+                                </header>
+                                <p>Phase transitions, Shock Blast, Rocket Strike, Laser Barrage, P3Wx2 Laser.</p>
+                                <pre><code>d0V... (Mimiron String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0V... (Mimiron String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Halion (Ruby Sanctum)</h3>
+                                    <span class="wa-tag">RS</span>
+                                </header>
+                                <p>Phase 1/2/3 transitions, Twilight Cutter, Meteor Strike, Corporeality tracking.</p>
+                                <pre><code>d4W... (Halion String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4W... (Halion String)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Anub'arak (ToC)</h3>
+                                    <span class="wa-tag">ToC</span>
+                                </header>
+                                <p>Burrow phases, Pursue, Freezing Slash, Leeching Swarm, Add management.</p>
+                                <pre><code>d8X... (Anub'arak String)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8X... (Anub'arak String)">Copy Import String</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Class Specific -->
+                    <div class="tab-panel" id="tab-class">
+                        <h2>Class Specific WeakAuras</h2>
+                        <p class="tab-note">Click a class to expand their WeakAuras</p>
+                        <div class="class-wa-accordion">
+                            <!-- Death Knight -->
+                            <details class="class-wa">
+                                <summary>💀 Death Knight</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Rune Tracker</h3><span class="wa-tag">DK</span></header>
+                                        <p>Visual rune display with cooldowns, blood/frost/unholy rune tracking.</p>
+                                        <pre><code>d4A... (DK Rune Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4A... (DK Rune Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Runic Power Bar</h3><span class="wa-tag">DK</span></header>
+                                        <p>Runic Power with threshold alerts for Death Coil, Frost Strike, Rune Strike.</p>
+                                        <pre><code>d8B... (DK RP Bar)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8B... (DK RP Bar)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Blood Shield Tracker</h3><span class="wa-tag">Blood</span></header>
+                                        <p>Blood Shield absorb amount, duration, and optimal Death Strike timing.</p>
+                                        <pre><code>d0C... (Blood Shield)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0C... (Blood Shield)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Unholy: Festering Wounds</h3><span class="wa-tag">Unholy</span></header>
+                                        <p>Festering Wound stacks on target, Scourge Strike readiness, Apocalypse window.</p>
+                                        <pre><code>d4D... (Festering Wounds)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4D... (Festering Wounds)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Frost: Killing Machine / Rime</h3><span class="wa-tag">Frost</span></header>
+                                        <p>Killing Machine and Freezing Fog (Rime) proc tracking with audio alerts.</p>
+                                        <pre><code>d8E... (KM/Rime Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8E... (KM/Rime Procs)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Druid -->
+                            <details class="class-wa">
+                                <summary>🐻 Druid</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Eclipse Tracker (Balance)</h3><span class="wa-tag">Balance</span></header>
+                                        <p>Solar/Lunar Eclipse bar, energy, next eclipse prediction, Starfall cooldown.</p>
+                                        <pre><code>d4F... (Eclipse Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4F... (Eclipse Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Feral: Combo Points + Energy</h3><span class="wa-tag">Feral</span></header>
+                                        <p>Combo points, energy, Rip/Rake/Thrash durations, Tiger's Fury, Berserk.</p>
+                                        <pre><code>d8G... (Feral Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8G... (Feral Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Guardian: Survival CDs</h3><span class="wa-tag">Guardian</span></header>
+                                        <p>Savage Defense, Frenzied Regeneration, Ironfur, Mark of Ursol tracking.</p>
+                                        <pre><code>d0H... (Guardian CDs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0H... (Guardian CDs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Resto: HoT Tracker</h3><span class="wa-tag">Resto</span></header>
+                                        <p>Rejuv, Regrowth, Wild Growth, Lifebloom, Swiftmend, Efflorescence tracking.</p>
+                                        <pre><code>d4I... (Resto HoTs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4I... (Resto HoTs)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Hunter -->
+                            <details class="class-wa">
+                                <summary>🏹 Hunter</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Focus Bar + Cooldowns</h3><span class="wa-tag">All Specs</span></header>
+                                        <p>Focus resource, major CDs (Bestial Wrath, Rapid Fire, Readiness), pet status.</p>
+                                        <pre><code>d4J... (Hunter Focus)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4J... (Hunter Focus)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>BM: Pet Frenzy Stacks</h3><span class="wa-tag">BM</span></header>
+                                        <p>Frenzy stacks on pet, Kill Command cooldown, Dire Beast, Stampede tracking.</p>
+                                        <pre><code>d8K... (BM Pet Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8K... (BM Pet Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>MM: Steady Focus / Aimed</h3><span class="wa-tag">MM</span></header>
+                                        <p>Steady Focus buff, Aimed Shot cast time, Rapid Fire, Chimera Shot cooldown.</p>
+                                        <pre><code>d0L... (MM Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0L... (MM Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Surv: Lock and Load</h3><span class="wa-tag">Surv</span></header>
+                                        <p>Lock and Load procs, Explosive Shot, Black Arrow, Serpent Sting duration.</p>
+                                        <pre><code>d4M... (Surv LnL)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4M... (Surv LnL)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Mage -->
+                            <details class="class-wa">
+                                <summary>🔮 Mage</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Arcane: Charge Tracker</h3><span class="wa-tag">Arcane</span></header>
+                                        <p>Arcane Charges, Arcane Blast stacks, Missile Barrage procs, Evocation timing.</p>
+                                        <pre><code>d4N... (Arcane Charges)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4N... (Arcane Charges)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Fire: Hot Streak / Pyro</h3><span class="wa-tag">Fire</span></header>
+                                        <p>Hot Streak (Instant Pyro), Heating Up, Combustion, Living Bomb, Ignite tracking.</p>
+                                        <pre><code>d8O... (Fire Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8O... (Fire Procs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Frost: Fingers / Brain Freeze</h3><span class="wa-tag">Frost</span></header>
+                                        <p>Fingers of Frost, Brain Freeze, Icicles, Frozen Orb, Water Elemental.</p>
+                                        <pre><code>d0P... (Frost Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0P... (Frost Procs)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Paladin -->
+                            <details class="class-wa">
+                                <summary>⚖️ Paladin</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Holy Power Tracker</h3><span class="wa-tag">Ret/Prot</span></header>
+                                        <p>Holy Power (3.3.5 uses different system), HP generators, TV/DS/Inq timing.</p>
+                                        <pre><code>d4Q... (Holy Power)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4Q... (Holy Power)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Ret: Art of War / Divine Purpose</h3><span class="wa-tag">Ret</span></header>
+                                        <p>Art of War procs, Divine Purpose, Crusader Strike, Judgment, Exorcism CDs.</p>
+                                        <pre><code>d8R... (Ret Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8R... (Ret Procs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Prot: Holy Shield / SotR</h3><span class="wa-tag">Prot</span></header>
+                                        <p>Holy Shield charges, Shield of Righteousness, Judgment, Avenger's Shield CDs.</p>
+                                        <pre><code>d0S... (Prot Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0S... (Prot Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Holy: Infusion of Light</h3><span class="wa-tag">Holy</span></header>
+                                        <p>Infusion of Light procs, Holy Shock, Divine Plea, Beacon of Light target.</p>
+                                        <pre><code>d4T... (Holy Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4T... (Holy Procs)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Priest -->
+                            <details class="class-wa">
+                                <summary>⛪ Priest</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Shadow: Orbs / DoT Tracker</h3><span class="wa-tag">Shadow</span></header>
+                                        <p>Shadow Orbs (3.3.5), VT/SWP/DP durations, Mind Blast, Shadowfiend, Dispersion.</p>
+                                        <pre><code>d4U... (Shadow Orbs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4U... (Shadow Orbs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Disc: Grace / Penance</h3><span class="wa-tag">Disc</span></header>
+                                        <p>Grace stacks, Penance cooldown, Power Word: Shield, Borrowed Time, Rapture ICD.</p>
+                                        <pre><code>d8V... (Disc Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8V... (Disc Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Holy: Serendipity / Chakra</h3><span class="wa-tag">Holy</span></header>
+                                        <p>Serendipity stacks, Chakra state, Circle of Healing, Guardian Spirit, Lightwell.</p>
+                                        <pre><code>d0W... (Holy Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0W... (Holy Tracker)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Rogue -->
+                            <details class="class-wa">
+                                <summary>🗡️ Rogue</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Combo Points + Anticipation</h3><span class="wa-tag">All Specs</span></header>
+                                        <p>Combo points, Anticipation stacks (if talented), Bandit's Guile (Combat).</p>
+                                        <pre><code>d4X... (Rogue CPs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4X... (Rogue CPs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Assn: Envenom / Rupture</h3><span class="wa-tag">Assassination</span></header>
+                                        <p>Deadly Poison stacks, Rupture/Vendetta/Envenom durations, Mutilate energy.</p>
+                                        <pre><code>d8Y... (Assn Tracker)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8Y... (Assn Tracker)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Combat: Bandit's Guile</h3><span class="wa-tag">Combat</span></header>
+                                        <p>Bandit's Guile depth (Shallow/Moderate/Deep), Revealing Strike, Killing Spree.</p>
+                                        <pre><code>d0Z... (Combat Guile)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0Z... (Combat Guile)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Sub: Shadow Dance / Find Weakness</h3><span class="wa-tag">Subtlety</span></header>
+                                        <p>Shadow Dance charges, Find Weakness, Hemorrhage, Recuperate, Slice and Dice.</p>
+                                        <pre><code>d4A2... (Sub Dance)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4A2... (Sub Dance)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Shaman -->
+                            <details class="class-wa">
+                                <summary>🌊 Shaman</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Maelstrom Weapon Tracker</h3><span class="wa-tag">Enh</span></header>
+                                        <p>Maelstrom Weapon stacks (5 = instant), Lightning Bolt/Chain Lightning/Healing Wave.</p>
+                                        <pre><code>d4B2... (Maelstrom)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4B2... (Maelstrom)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Elem: Lava Surge / Fulmination</h3><span class="wa-tag">Elemental</span></header>
+                                        <p>Lava Surge procs, Fulmination (Earth Shock), Flame Shock, Lava Burst CDs.</p>
+                                        <pre><code>d8C2... (Elem Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8C2... (Elem Procs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Resto: Tidal Waves / Riptide</h3><span class="wa-tag">Resto</span></header>
+                                        <p>Tidal Waves stacks, Riptide duration, Healing Rain, Spirit Link, Mana Tide.</p>
+                                        <pre><code>d0D2... (Resto Tidal)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0D2... (Resto Tidal)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Warlock -->
+                            <details class="class-wa">
+                                <summary>👿 Warlock</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Soul Shard Tracker</h3><span class="wa-tag">All Specs</span></header>
+                                        <p>Soul Shards, Soulburn, Soul Swap, Demonic Circle, Healthstone cooldown.</p>
+                                        <pre><code>d4E2... (Soul Shards)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4E2... (Soul Shards)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Aff: DoT Pandemic Tracker</h3><span class="wa-tag">Affliction</span></header>
+                                        <p>UA/Corruption/HAUNT durations with pandemic window, Drain Soul, Soulburn:SS.</p>
+                                        <pre><code>d8F2... (Aff DoTs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8F2... (Aff DoTs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Demo: Metamorphosis / DF</h3><span class="wa-tag">Demonology</span></header>
+                                        <p>Metamorphosis duration, Demonic Fury, Hand of Gul'dan, Immolation Aura, Felguard.</p>
+                                        <pre><code>d0G2... (Demo Meta)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0G2... (Demo Meta)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Destro: Backdraft / Ember</h3><span class="wa-tag">Destruction</span></header>
+                                        <p>Backdraft stacks, Burning Embers, Chaos Bolt, Conflagrate, Rain of Fire.</p>
+                                        <pre><code>d4H2... (Destro Embers)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4H2... (Destro Embers)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Warrior -->
+                            <details class="class-wa">
+                                <summary>⚔️ Warrior</summary>
+                                <div class="wa-grid">
+                                    <article class="wa-card">
+                                        <header><h3>Rage Bar + CDs</h3><span class="wa-tag">All Specs</span></header>
+                                        <p>Rage resource, Battle/Commanding Shout, Demoralizing Shout, Rallying Cry.</p>
+                                        <pre><code>d4I2... (Warrior Rage)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4I2... (Warrior Rage)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Arms: Taste for Blood / Sudden Death</h3><span class="wa-tag">Arms</span></header>
+                                        <p>Taste for Blood stacks, Sudden Death procs, Colossus Smash, Bladestorm, Sweeping Strikes.</p>
+                                        <pre><code>d8J2... (Arms Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d8J2... (Arms Procs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Fury: Raging Blow / Bloodsurge</h3><span class="wa-tag">Fury</span></header>
+                                        <p>Raging Blow charges, Bloodsurge (Instant Slam), Death Wish, Recklessness, BT/RB/CD.</p>
+                                        <pre><code>d0K2... (Fury Procs)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d0K2... (Fury Procs)">Copy</button>
+                                    </article>
+                                    <article class="wa-card">
+                                        <header><h3>Prot: Shield Block / Barrier</h3><span class="wa-tag">Protection</span></header>
+                                        <p>Shield Block charges, Shield Barrier absorb, Revenge, Devastate, SBlock uptime.</p>
+                                        <pre><code>d4L2... (Prot Shield)</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="d4L2... (Prot Shield)">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+
+                    <!-- Utility -->
+                    <div class="tab-panel" id="tab-utility">
+                        <h2>Utility & UI WeakAuras</h2>
+                        <div class="wa-grid">
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Threat Meter</h3>
+                                    <span class="wa-tag">UI</span>
+                                </header>
+                                <p>Threat percentage on target, aggro warning, tank threat comparison.</p>
+                                <pre><code>d4M2... (Threat Meter)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4M2... (Threat Meter)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Range Check</h3>
+                                    <span class="wa-tag">UI</span>
+                                </header>
+                                <p>Shows distance to target, out-of-range coloring for spells/abilities.</p>
+                                <pre><code>d8N2... (Range Check)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8N2... (Range Check)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Cast Bar (Player/Target/Focus)</h3>
+                                    <span class="wa-tag">UI</span>
+                                </header>
+                                <p>Customizable cast bars with latency zone, interruptible shield, pushback.</p>
+                                <pre><code>d0O2... (Cast Bars)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0O2... (Cast Bars)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Swing Timer</h3>
+                                    <span class="wa-tag">Melee</span>
+                                </header>
+                                <p>Main hand/off-hand swing timers, parry haste, dual wield tracking.</p>
+                                <pre><code>d4P2... (Swing Timer)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4P2... (Swing Timer)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>GCD Tracker</h3>
+                                    <span class="wa-tag">All</span>
+                                </header>
+                                <p>Global cooldown visual, spell queue window, latency indicator.</p>
+                                <pre><code>d8Q2... (GCD Tracker)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8Q2... (GCD Tracker)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Raid Frame Debuff Highlight</h3>
+                                    <span class="wa-tag">Healers</span>
+                                </header>
+                                <p>Highlights specific debuffs on raid frames (magic, poison, disease, curse).</p>
+                                <pre><code>d0R2... (Raid Debuffs)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d0R2... (Raid Debuffs)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>Loot Announcer</h3>
+                                    <span class="wa-tag">Utility</span>
+                                </header>
+                                <p>Announces loot rolls, BoE drops, mount drops, legendary fragments to chat.</p>
+                                <pre><code>d4S2... (Loot Announce)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d4S2... (Loot Announce)">Copy Import String</button>
+                            </article>
+
+                            <article class="wa-card">
+                                <header>
+                                    <h3>M+ / Dungeon Affix Tracker</h3>
+                                    <span class="wa-tag">Dungeons</span>
+                                </header>
+                                <p>Tracks affix timers (though M+ not in WotLK, useful for custom dungeon runs).</p>
+                                <pre><code>d8T2... (Affix Tracker)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="d8T2... (Affix Tracker)">Copy Import String</button>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="wa-resources">
+            <div class="container">
+                <h2>Additional Resources</h2>
+                <div class="resources-grid">
+                    <a href="https://wago.io/" target="_blank" class="resource-card">
+                        <h3>Wago.io</h3>
+                        <p>Largest WeakAuras sharing site - search for any class/boss/utility aura</p>
+                    </a>
+                    <a href="https://github.com/WeakAuras/WeakAuras2" target="_blank" class="resource-card">
+                        <h3>WeakAuras GitHub</h3>
+                        <p>Official repository, bug reports, and development updates</p>
+                    </a>
+                    <a href="https://www.reddit.com/r/wowui/" target="_blank" class="resource-card">
+                        <h3>r/wowui</h3>
+                        <p>Reddit community for UI showcases, WeakAuras help, and addon discussions</p>
+                    </a>
+                    <a href="https://discord.gg/weakauras" target="_blank" class="resource-card">
+                        <h3>WeakAuras Discord</h3>
+                        <p>Official Discord for support, sharing, and development discussion</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../classes/index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        // Tab switching for WeakAuras
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.tab-panel');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+                });
+            });
+
+            // Copy button feedback
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const original = this.textContent;
+                    this.textContent = 'Copied!';
+                    this.classList.add('copied');
+                    setTimeout(() => {
+                        this.textContent = original;
+                        this.classList.remove('copied');
+                    }, 1500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

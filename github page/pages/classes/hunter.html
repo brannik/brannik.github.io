@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hunter Class Guide for WoW 3.3.5a - Beast Mastery, Marksmanship, Survival specs, rotations, talents, and gear">
+    <title>Hunter Guide - WoW 3.3.5a Class Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="index.html" class="nav-link active">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="deathknight.html">Death Knight</a></li>
+                        <li><a href="druid.html">Druid</a></li>
+                        <li><a href="hunter.html">Hunter</a></li>
+                        <li><a href="mage.html">Mage</a></li>
+                        <li><a href="paladin.html">Paladin</a></li>
+                        <li><a href="priest.html">Priest</a></li>
+                        <li><a href="rogue.html">Rogue</a></li>
+                        <li><a href="shaman.html">Shaman</a></li>
+                        <li><a href="warlock.html">Warlock</a></li>
+                        <li><a href="warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="index.html">Class Guides</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Hunter</span>
+                </nav>
+                <h1>Hunter</h1>
+                <p class="page-subtitle">Pure ranged DPS - Beast Mastery, Marksmanship, Survival</p>
+            </div>
+        </section>
+
+        <section class="class-overview">
+            <div class="container">
+                <div class="spec-tabs">
+                    <button class="spec-tab active" data-spec="bm">Beast Mastery</button>
+                    <button class="spec-tab" data-spec="mm">Marksmanship</button>
+                    <button class="spec-tab" data-spec="surv">Survival</button>
+                    <button class="spec-tab" data-spec="general">General</button>
+                </div>
+
+                <div class="spec-content">
+                    <!-- BM -->
+                    <div class="spec-panel active" id="spec-bm">
+                        <h2>Beast Mastery Hunter</h2>
+                        <p class="spec-desc">Pet-focused spec. High pet damage, Bestial Wrath burst. Easy rotation, good mobility.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>51/0/20 or 51/2/18
+Key: Bestial Wrath, Pet Talents, Focus Fire, The Beast Within, Catlike Reflexes</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Kill Command (on CD)</li>
+                            <li>Bestial Wrath (on CD) + Kill Command spam</li>
+                            <li>Arcane Shot (focus dump)</li>
+                            <li>Steady Shot (focus regen)</li>
+                            <li>Multi-Shot (AoE)</li>
+                            <li>Rapid Fire (CD)</li>
+                            <li>Call of the Wild (pet CD)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263)</li>
+                            <li>Agility</li>
+                            <li>Armor Penetration</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                        </ol>
+
+                        <h3>Pet Management</h3>
+                        <ul>
+                            <li>Ferocity pet (Wolf, Cat, Devilsaur)</li>
+                            <li>Call of the Wild + Rabid macro</li>
+                            <li>Bestial Wrath: Pet immune CC</li>
+                            <li>Focus Fire: Consume Frenzy stacks</li>
+                        </ul>
+                    </div>
+
+                    <!-- MM -->
+                    <div class="spec-panel" id="spec-mm">
+                        <h2>Marksmanship Hunter</h2>
+                        <p class="spec-desc">Burst/precision spec. Aimed Shot, Chimera Shot, Silencing Shot. High single target.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>51/0/20 or 53/18/0
+Key: Chimera Shot, Aimed Shot, Silencing Shot, Master Marksman, Pierce Armor</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Chimera Shot (on CD)</li>
+                            <li>Aimed Shot (proc / focus > 80)</li>
+                            <li>Steady Shot (focus regen)</li>
+                            <li>Arcane Shot (focus dump)</li>
+                            <li>Multi-Shot (AoE)</li>
+                            <li>Rapid Fire (CD)</li>
+                            <li>Readiness (resets CDs)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263)</li>
+                            <li>Agility</li>
+                            <li>Armor Penetration (cap)</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                        </ol>
+                    </div>
+
+                    <!-- Survival -->
+                    <div class="spec-panel" id="spec-surv">
+                        <h2>Survival Hunter</h2>
+                        <p class="spec-desc">Trap/utility spec. Explosive Shot, Black Arrow, Lock and Load procs. Strong AoE.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>0/15/56
+Key: Explosive Shot, Black Arrow, Lock and Load, Noxious Stings, Resourcefulness</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Explosive Shot (on CD)</li>
+                            <li>Black Arrow (on CD)</li>
+                            <li>Lock and Load proc → Explosive Shot x2</li>
+                            <li>Arcane Shot (focus dump)</li>
+                            <li>Steady Shot (focus regen)</li>
+                            <li>Multi-Shot / Volley (AoE)</li>
+                            <li>Rapid Fire (CD)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263)</li>
+                            <li>Agility</li>
+                            <li>Crit</li>
+                            <li>Armor Penetration</li>
+                            <li>Haste</li>
+                        </ol>
+                    </div>
+
+                    <!-- General -->
+                    <div class="spec-panel" id="spec-general">
+                        <h2>General Hunter Info</h2>
+
+                        <h3>Races</h3>
+                        <ul>
+                            <li><strong>Alliance:</strong> Night Elf (Shadowmeld), Draenei (Hit aura), Dwarf (Stoneform)</li>
+                            <li><strong>Horde:</strong> Troll (Berserking), Orc (Blood Fury), Tauren (War Stomp), Blood Elf (Arcane Torrent)</li>
+                        </ul>
+
+                        <h3>Professions</h3>
+                        <ul>
+                            <li><strong>Engineering:</strong> Glove enchant, Nitro Boosts, Saronite Bombs (best)</li>
+                            <li><strong>Jewelcrafting:</strong> 3x Dragon's Eye</li>
+                            <li><strong>Blacksmithing:</strong> 2 extra sockets</li>
+                            <li><strong>Leatherworking:</strong> Fur Lining</li>
+                        </ul>
+
+                        <h3>Key Utility</h3>
+                        <ul>
+                            <li><strong>Misdirection:</strong> Threat transfer (30 sec)</li>
+                            <li><strong>Feign Death:</strong> Drop threat/combat</li>
+                            <li><strong>Tranquilizing Shot:</strong> Remove enrage</li>
+                            <li><strong>Scatter Shot:</strong> Disorient (30 sec)</li>
+                            <li><strong>Freezing Trap:</strong> CC (30 sec)</li>
+                            <li><strong>Wyvern Sting:</strong> Sleep (45 sec)</li>
+                            <li><strong>Silencing Shot:</strong> Interrupt (MM)</li>
+                            <li><strong>Master's Call:</strong> Freedom (45 sec)</li>
+                            <li><strong>Roar of Sacrifice:</strong> Damage redirect (pet)</li>
+                            <li><strong>Aspects:</strong> Viper (mana), Hawk (damage), Pack (speed), Wild (crit)</li>
+                        </ul>
+
+                        <h3>Pet Families (3.3.5a)</h3>
+                        <ul>
+                            <li><strong>Ferocity (DPS):</strong> Wolf, Cat, Devilsaur, Spirit Beast, Raptor</li>
+                            <li><strong>Tenacity (Tank):</strong> Turtle, Bear, Gorilla, Rhino, Worm</li>
+                            <li><strong>Cunning (PvP):</strong> Spider, Bat, Bird of Prey, Chimaera, Silithid</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.spec-tab');
+            const panels = document.querySelectorAll('.spec-panel');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('spec-' + this.dataset.spec).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

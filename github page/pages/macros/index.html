@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WoW 3.3.5a Macros - Ready-to-use macros for all classes: PvE, PvP, and quality of life macros for Wrath of the Lich King Classic">
+    <title>Macros - WoW 3.3.5a Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../classes/druid.html">Druid</a></li>
+                        <li><a href="../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../classes/mage.html">Mage</a></li>
+                        <li><a href="../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../classes/priest.html">Priest</a></li>
+                        <li><a href="../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Macros</span>
+                </nav>
+                <h1>Macros</h1>
+                <p class="page-subtitle">Ready-to-use macros for all classes - PvE, PvP, and Quality of Life</p>
+            </div>
+        </section>
+
+        <section class="macro-categories">
+            <div class="container">
+                <div class="category-tabs">
+                    <button class="tab-btn active" data-tab="general">General / QoL</button>
+                    <button class="tab-btn" data-tab="pve">PvE / Raid</button>
+                    <button class="tab-btn" data-tab="pvp">PvP / Arena</button>
+                    <button class="tab-btn" data-tab="class">Class Specific</button>
+                </div>
+
+                <div class="tab-content">
+                    <!-- General/QoL Macros -->
+                    <div class="tab-panel active" id="tab-general">
+                        <h2>General & Quality of Life Macros</h2>
+                        <div class="macro-grid">
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Auto-Loot & Quest</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/script SetCVar("autoLootDefault", 1)
+/script SetCVar("autoQuestWatch", 1)
+/script SetCVar("autoQuestProgress", 1)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/script SetCVar("autoLootDefault", 1)
+/script SetCVar("autoQuestWatch", 1)
+/script SetCVar("autoQuestProgress", 1)">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Mouseover Interact</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/target mouseover
+/interact</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/target mouseover
+/interact">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Delete Junk Items</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/run for b=0,4 do for s=1,GetContainerNumSlots(b) do local n=GetContainerItemLink(b,s) if n and string.find(n,"9d9d9d") then PickupContainerItem(b,s) DeleteCursorItem() end end end</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/run for b=0,4 do for s=1,GetContainerNumSlots(b) do local n=GetContainerItemLink(b,s) if n and string.find(n,"9d9d9d") then PickupContainerItem(b,s) DeleteCursorItem() end end end">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Equipment Set Swap</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/equipset [spec:1] SetName1; [spec:2] SetName2</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/equipset [spec:1] SetName1; [spec:2] SetName2">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Cancel Aura (Buff)</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/cancelaura Spell Name
+/cancelaura Hand of Protection
+/cancelaura Divine Shield</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/cancelaura Spell Name
+/cancelaura Hand of Protection
+/cancelaura Divine Shield">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Say Target Name</h3>
+                                    <span class="macro-tag">QoL</span>
+                                </header>
+                                <pre><code>/run SendChatMessage("Targeting: "..(UnitName("target") or "none"), "SAY")</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/run SendChatMessage("Targeting: "..(UnitName("target") or "none"), "SAY")">Copy</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- PvE Macros -->
+                    <div class="tab-panel" id="tab-pve">
+                        <h2>PvE / Raid Macros</h2>
+                        <div class="macro-grid">
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Focus Target Setup</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/focus [@mouseover,exists,harm]
+/focus [@target,exists,harm]
+/clearfocus [@focus,dead][@focus,noexists]</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/focus [@mouseover,exists,harm]
+/focus [@target,exists,harm]
+/clearfocus [@focus,dead][@focus,noexists]">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Interrupt on Focus</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/cast [@focus,exists,harm] Kick; Kick</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/cast [@focus,exists,harm] Kick; Kick">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Trinket + Racial + Potion</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/use 13
+/use 14
+/cast Blood Fury
+/use Potion of Speed</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/use 13
+/use 14
+/cast Blood Fury
+/use Potion of Speed">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Raid Marker (Skull)</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/run SetRaidTarget("target", 8)</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/run SetRaidTarget("target", 8)">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Battle Rez Announce</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/cast Rebirth
+/ra Rebirthing %t!</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/cast Rebirth
+/ra Rebirthing %t!">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Innervate Announce</h3>
+                                    <span class="macro-tag">Raid</span>
+                                </header>
+                                <pre><code>/cast Innervate
+/ra Innervate on %t!</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/cast Innervate
+/ra Innervate on %t!">Copy</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- PvP Macros -->
+                    <div class="tab-panel" id="tab-pvp">
+                        <h2>PvP / Arena Macros</h2>
+                        <div class="macro-grid">
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Arena 1/2/3 Target</h3>
+                                    <span class="macro-tag">Arena</span>
+                                </header>
+                                <pre><code>/target arena1
+/target arena2
+/target arena3</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/target arena1
+/target arena2
+/target arena3">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Focus Arena Target</h3>
+                                    <span class="macro-tag">Arena</span>
+                                </header>
+                                <pre><code>/focus arena1
+/focus arena2
+/focus arena3</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/focus arena1
+/focus arena2
+/focus arena3">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>CC on Focus (Blind/Sheep/etc)</h3>
+                                    <span class="macro-tag">Arena</span>
+                                </header>
+                                <pre><code>/cast [@focus,exists,harm] Blind; Blind</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/cast [@focus,exists,harm] Blind; Blind">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Party 1/2 Target</h3>
+                                    <span class="macro-tag">Arena</span>
+                                </header>
+                                <pre><code>/target party1
+/target party2</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/target party1
+/target party2">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Trinket (Medallion)</h3>
+                                    <span class="macro-tag">PvP</span>
+                                </header>
+                                <pre><code>/use Medallion of the Alliance
+/use Medallion of the Horde</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/use Medallion of the Alliance
+/use Medallion of the Horde">Copy</button>
+                            </article>
+
+                            <article class="macro-card">
+                                <header>
+                                    <h3>Stopcasting + Spell</h3>
+                                    <span class="macro-tag">PvP</span>
+                                </header>
+                                <pre><code>/stopcasting
+/cast Counterspell</code></pre>
+                                <button class="btn btn-small copy-btn" data-copy="/stopcasting
+/cast Counterspell">Copy</button>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Class Specific -->
+                    <div class="tab-panel" id="tab-class">
+                        <h2>Class Specific Macros</h2>
+                        <p class="tab-note">Click a class to expand their macros</p>
+                        <div class="class-macro-accordion">
+                            <!-- Death Knight -->
+                            <details class="class-macro">
+                                <summary>💀 Death Knight</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Death Grip Focus</h3><span class="macro-tag">DK</span></header>
+                                        <pre><code>/cast [@focus,exists,harm] Death Grip; Death Grip</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,exists,harm] Death Grip; Death Grip">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Raise Ally (Battle Rez)</h3><span class="macro-tag">DK</span></header>
+                                        <pre><code>/cast Raise Ally
+/ra Raise Ally on %t!</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Raise Ally
+/ra Raise Ally on %t!">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>AMS + IBF Combo</h3><span class="macro-tag">DK</span></header>
+                                        <pre><code>/cast Anti-Magic Shell
+/cast Icebound Fortitude</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Anti-Magic Shell
+/cast Icebound Fortitude">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Druid -->
+                            <details class="class-macro">
+                                <summary>🐻 Druid</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Rebirth</h3><span class="macro-tag">Druid</span></header>
+                                        <pre><code>/cast [@mouseover,help,dead] Rebirth; Rebirth</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@mouseover,help,dead] Rebirth; Rebirth">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Travel Form Swap</h3><span class="macro-tag">Druid</span></header>
+                                        <pre><code>/cast [indoors] Cat Form; [flyable] Flight Form; Travel Form</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [indoors] Cat Form; [flyable] Flight Form; Travel Form">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Innervate Focus</h3><span class="macro-tag">Druid</span></header>
+                                        <pre><code>/cast [@focus,help] Innervate; Innervate</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Innervate; Innervate">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Hunter -->
+                            <details class="class-macro">
+                                <summary>🏹 Hunter</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Misdirect Focus</h3><span class="macro-tag">Hunter</span></header>
+                                        <pre><code>/cast [@focus,help] Misdirection; Misdirection</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Misdirection; Misdirection">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Feign Death + Drink</h3><span class="macro-tag">Hunter</span></header>
+                                        <pre><code>/cast Feign Death
+/use Conjured Water</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Feign Death
+/use Conjured Water">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Pet Attack/Assist</h3><span class="macro-tag">Hunter</span></header>
+                                        <pre><code>/petattack [@target,harm]
+/petfollow [@target,noexists]</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/petattack [@target,harm]
+/petfollow [@target,noexists]">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Mage -->
+                            <details class="class-macro">
+                                <summary>🔮 Mage</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Counterspell</h3><span class="macro-tag">Mage</span></header>
+                                        <pre><code>/stopcasting
+/cast [@mouseover,harm] Counterspell; Counterspell</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/stopcasting
+/cast [@mouseover,harm] Counterspell; Counterspell">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Blink Forward Only</h3><span class="macro-tag">Mage</span></header>
+                                        <pre><code>/cast Blink
+/moveforward</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Blink
+/moveforward">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Poly Focus</h3><span class="macro-tag">Mage</span></header>
+                                        <pre><code>/cast [@focus,harm] Polymorph; Polymorph</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,harm] Polymorph; Polymorph">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Paladin -->
+                            <details class="class-macro">
+                                <summary>⚖️ Paladin</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Cleanse</h3><span class="macro-tag">Paladin</span></header>
+                                        <pre><code>/cast [@mouseover,help] Cleanse; Cleanse</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@mouseover,help] Cleanse; Cleanse">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Hand of Sacrifice Focus</h3><span class="macro-tag">Paladin</span></header>
+                                        <pre><code>/cast [@focus,help] Hand of Sacrifice; Hand of Sacrifice</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Hand of Sacrifice; Hand of Sacrifice">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Divine Shield Cancel</h3><span class="macro-tag">Paladin</span></header>
+                                        <pre><code>/cancelaura Divine Shield
+/cast Divine Shield</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cancelaura Divine Shield
+/cast Divine Shield">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Priest -->
+                            <details class="class-macro">
+                                <summary>⛪ Priest</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Dispel</h3><span class="macro-tag">Priest</span></header>
+                                        <pre><code>/cast [@mouseover,help] Dispel Magic; [@mouseover,harm] Dispel Magic; Dispel Magic</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@mouseover,help] Dispel Magic; [@mouseover,harm] Dispel Magic; Dispel Magic">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Pain Suppression Focus</h3><span class="macro-tag">Priest</span></header>
+                                        <pre><code>/cast [@focus,help] Pain Suppression; Pain Suppression</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Pain Suppression; Pain Suppression">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Shadowfiend Target</h3><span class="macro-tag">Priest</span></header>
+                                        <pre><code>/cast [@target,harm] Shadowfiend; [@targettarget,harm] Shadowfiend</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@target,harm] Shadowfiend; [@targettarget,harm] Shadowfiend">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Rogue -->
+                            <details class="class-macro">
+                                <summary>🗡️ Rogue</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Tricks of the Trade Focus</h3><span class="macro-tag">Rogue</span></header>
+                                        <pre><code>/cast [@focus,help] Tricks of the Trade; Tricks of the Trade</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Tricks of the Trade; Tricks of the Trade">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Kick Focus</h3><span class="macro-tag">Rogue</span></header>
+                                        <pre><code>/stopcasting
+/cast [@focus,harm] Kick; Kick</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/stopcasting
+/cast [@focus,harm] Kick; Kick">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Vanish + Sap</h3><span class="macro-tag">Rogue</span></header>
+                                        <pre><code>/cast Vanish
+/cast Sap</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Vanish
+/cast Sap">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Shaman -->
+                            <details class="class-macro">
+                                <summary>🌊 Shaman</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Purge</h3><span class="macro-tag">Shaman</span></header>
+                                        <pre><code>/cast [@mouseover,harm] Purge; Purge</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@mouseover,harm] Purge; Purge">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Wind Shear Focus</h3><span class="macro-tag">Shaman</span></header>
+                                        <pre><code>/stopcasting
+/cast [@focus,harm] Wind Shear; Wind Shear</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/stopcasting
+/cast [@focus,harm] Wind Shear; Wind Shear">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Nature's Swiftness + Heal</h3><span class="macro-tag">Shaman</span></header>
+                                        <pre><code>/cast Nature's Swiftness
+/cast [@mouseover,help] Healing Wave; Healing Wave</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Nature's Swiftness
+/cast [@mouseover,help] Healing Wave; Healing Wave">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Warlock -->
+                            <details class="class-macro">
+                                <summary>👿 Warlock</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Mouseover Fear</h3><span class="macro-tag">Warlock</span></header>
+                                        <pre><code>/cast [@mouseover,harm] Fear; Fear</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@mouseover,harm] Fear; Fear">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Healthstone Self</h3><span class="macro-tag">Warlock</span></header>
+                                        <pre><code>/use Healthstone
+/use Master Healthstone</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/use Healthstone
+/use Master Healthstone">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Demonic Circle Teleport</h3><span class="macro-tag">Warlock</span></header>
+                                        <pre><code>/cast Demonic Circle: Teleport</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Demonic Circle: Teleport">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+
+                            <!-- Warrior -->
+                            <details class="class-macro">
+                                <summary>⚔️ Warrior</summary>
+                                <div class="macro-grid">
+                                    <article class="macro-card">
+                                        <header><h3>Charge/Intercept Focus</h3><span class="macro-tag">Warrior</span></header>
+                                        <pre><code>/cast [@focus,harm] Charge; Charge
+/cast [@focus,harm] Intercept; Intercept</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,harm] Charge; Charge
+/cast [@focus,harm] Intercept; Intercept">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Intervene Focus</h3><span class="macro-tag">Warrior</span></header>
+                                        <pre><code>/cast [@focus,help] Intervene; Intervene</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast [@focus,help] Intervene; Intervene">Copy</button>
+                                    </article>
+                                    <article class="macro-card">
+                                        <header><h3>Shield Wall + Enraged Regen</h3><span class="macro-tag">Warrior</span></header>
+                                        <pre><code>/cast Shield Wall
+/cast Enraged Regeneration</code></pre>
+                                        <button class="btn btn-small copy-btn" data-copy="/cast Shield Wall
+/cast Enraged Regeneration">Copy</button>
+                                    </article>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="macro-help">
+            <div class="container">
+                <h2>How to Use Macros</h2>
+                <div class="help-grid">
+                    <div class="help-card">
+                        <h3>1. Open Macro Window</h3>
+                        <p>Type <kbd>/macro</kbd> in chat or use the Game Menu → Macros</p>
+                    </div>
+                    <div class="help-card">
+                        <h3>2. Create New</h3>
+                        <p>Click "New", choose an icon, name it, and paste the macro text</p>
+                    </div>
+                    <div class="help-card">
+                        <h3>3. Bind a Key</h3>
+                        <p>Drag the macro to your action bar and bind a key in Key Bindings</p>
+                    </div>
+                    <div class="help-card">
+                        <h4>Macro Limits</h4>
+                        <ul>
+                            <li>255 character limit per macro</li>
+                            <li>18 global macros + 18 per character</li>
+                            <li>Use <kbd>#showtooltip</kbd> for tooltip display</li>
+                            <li><kbd>/castsequence</kbd> for rotation macros</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../classes/index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script>
+        // Tab switching for macros
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.tab-btn');
+            const panels = document.querySelectorAll('.tab-panel');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+                });
+            });
+
+            // Copy button feedback
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const original = this.textContent;
+                    this.textContent = 'Copied!';
+                    this.classList.add('copied');
+                    setTimeout(() => {
+                        this.textContent = original;
+                        this.classList.remove('copied');
+                    }, 1500);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
