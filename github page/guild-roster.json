@@ -1,0 +1,109 @@
+[
+  {
+    "name": "Arthasdk",
+    "class": "DEATHKNIGHT",
+    "level": 80,
+    "rank": "Guild Master",
+    "zone": "Icecrown Citadel",
+    "online": true,
+    "publicNote": "Main Tank - Blood",
+    "officerNote": "Alts: Arthaspal (Paladin), Arthaspri (Priest)",
+    "isMain": true,
+    "alts": [
+      { "name": "Arthaspal", "class": "PALADIN", "level": 80, "spec": "Holy" },
+      { "name": "Arthaspri", "class": "PRIEST", "level": 80, "spec": "Discipline" }
+    ]
+  },
+  {
+    "name": "Thrallsham",
+    "class": "SHAMAN",
+    "level": 80,
+    "rank": "Officer",
+    "zone": "Dalaran",
+    "online": true,
+    "publicNote": "Raid Leader - Ele/Resto",
+    "officerNote": "Alts: Thrallwar (Warrior)",
+    "isMain": true,
+    "alts": [
+      { "name": "Thrallwar", "class": "WARRIOR", "level": 80, "spec": "Protection" }
+    ]
+  },
+  {
+    "name": "Jainaproud",
+    "class": "MAGE",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Ulduar",
+    "online": false,
+    "publicNote": "Arcane/Fire DPS",
+    "officerNote": "",
+    "isMain": true,
+    "alts": []
+  },
+  {
+    "name": "Sylvanashunt",
+    "class": "HUNTER",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Trial of the Crusader",
+    "online": true,
+    "publicNote": "Marksmanship DPS",
+    "officerNote": "Alts: Sylvadalock (Warlock)",
+    "isMain": true,
+    "alts": [
+      { "name": "Sylvadalock", "class": "WARLOCK", "level": 80, "spec": "Affliction" }
+    ]
+  },
+  {
+    "name": "Utherlight",
+    "class": "PALADIN",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Naxxramas",
+    "online": false,
+    "publicNote": "Holy Healer",
+    "officerNote": "",
+    "isMain": true,
+    "alts": []
+  },
+  {
+    "name": "Illidanrog",
+    "class": "ROGUE",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Ruby Sanctum",
+    "online": true,
+    "publicNote": "Combat DPS",
+    "officerNote": "Alts: Illidandk (Death Knight)",
+    "isMain": true,
+    "alts": [
+      { "name": "Illidandk", "class": "DEATHKNIGHT", "level": 80, "spec": "Unholy" }
+    ]
+  },
+  {
+    "name": "Malfuriondru",
+    "class": "DRUID",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Obsidian Sanctum",
+    "online": false,
+    "publicNote": "Resto/Feral",
+    "officerNote": "",
+    "isMain": true,
+    "alts": []
+  },
+  {
+    "name": "Guldanlock",
+    "class": "WARLOCK",
+    "level": 80,
+    "rank": "Raider",
+    "zone": "Eye of Eternity",
+    "online": true,
+    "publicNote": "Destruction DPS",
+    "officerNote": "Alts: Guldanpri (Priest)",
+    "isMain": true,
+    "alts": [
+      { "name": "Guldanpri", "class": "PRIEST", "level": 80, "spec": "Shadow" }
+    ]
+  }
+]

@@ -2148,3 +2148,430 @@ h1, h2, h3, h4, h5, h6 {
         font-size: 0.85rem;
     }
 }
+
+/* ===== GUILD ROSTER STYLES ===== */
+.roster-header {
+    padding: var(--space-xl) var(--space-md);
+    background: var(--bg-secondary);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.roster-stats {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-xl);
+    margin-bottom: var(--space-lg);
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    min-width: 140px;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--wow-gold);
+    font-family: var(--font-heading);
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-top: var(--space-xs);
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    margin-top: var(--space-xs);
+}
+
+.roster-controls {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.search-box {
+    position: relative;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.search-box input {
+    width: 100%;
+    padding: var(--space-sm) var(--space-md) var(--space-sm) 40px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-primary);
+    font-size: 0.95rem;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: var(--wow-gold);
+    box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.2);
+}
+
+.search-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.filter-btn {
+    padding: var(--space-xs) var(--space-md);
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+}
+
+.filter-btn:hover {
+    border-color: var(--wow-gold);
+    color: var(--wow-gold);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, var(--wow-gold) 0%, var(--wow-gold-dark) 100%);
+    color: var(--bg-primary);
+    border-color: var(--wow-gold);
+}
+
+.roster-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+}
+
+.roster-list {
+    padding: var(--space-xl) var(--space-md);
+}
+
+.roster-table-container {
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+}
+
+.roster-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.roster-table th,
+.roster-table td {
+    padding: var(--space-sm) var(--space-md);
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.roster-table th {
+    background: var(--bg-tertiary);
+    color: var(--wow-gold);
+    font-weight: 600;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.roster-table tbody tr {
+    transition: background var(--transition-fast);
+}
+
+.roster-table tbody tr:hover {
+    background: var(--bg-hover);
+}
+
+.roster-table .main-row {
+    border-top: 1px solid var(--border-color);
+}
+
+.roster-table .main-row:first-child {
+    border-top: none;
+}
+
+.roster-table .main-row.online {
+    border-left: 3px solid var(--wow-green);
+}
+
+.roster-table .main-row.offline {
+    border-left: 3px solid var(--text-muted);
+}
+
+.roster-table .alt-row {
+    border-top: 1px solid var(--border-color);
+}
+
+.roster-table .col-expand {
+    width: 40px;
+    text-align: center;
+}
+
+.expand-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    transition: transform var(--transition-fast);
+}
+
+.roster-table .col-class {
+    width: 100px;
+}
+
+.class-icon {
+    display: inline-block;
+    margin-right: var(--space-xs);
+    font-size: 1.1rem;
+}
+
+.class-name {
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.main-badge {
+    display: inline-block;
+    margin-left: var(--space-xs);
+    color: var(--wow-gold);
+    font-size: 0.75rem;
+    vertical-align: middle;
+}
+
+.alt-label {
+    color: var(--text-muted);
+    margin-right: var(--space-xs);
+}
+
+.alt-spec {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-left: var(--space-xs);
+}
+
+.roster-table .col-name {
+    min-width: 150px;
+}
+
+.roster-table .col-level,
+.roster-table .col-rank,
+.roster-table .col-status {
+    width: 80px;
+    white-space: nowrap;
+}
+
+.roster-table .col-zone {
+    min-width: 150px;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--text-secondary);
+}
+
+.roster-table .col-note {
+    min-width: 200px;
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: var(--text-secondary);
+}
+
+.roster-empty {
+    padding: var(--space-3xl) var(--space-md);
+    text-align: center;
+}
+
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    color: var(--text-muted);
+}
+
+.empty-icon {
+    font-size: 4rem;
+    opacity: 0.5;
+}
+
+.empty-state h2 {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.empty-state p {
+    margin: 0;
+}
+
+/* Admin Upload Styles */
+.roster-admin {
+    padding: var(--space-2xl) var(--space-md);
+    background: var(--bg-secondary);
+    border-top: 1px solid var(--border-color);
+}
+
+.roster-admin h2 {
+    color: var(--wow-gold);
+    margin-bottom: var(--space-xs);
+}
+
+.roster-admin > p {
+    color: var(--text-secondary);
+    margin-bottom: var(--space-lg);
+}
+
+.upload-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-2xl);
+    border: 2px dashed var(--border-color);
+    border-radius: 10px;
+    background: var(--bg-card);
+    transition: all var(--transition-fast);
+}
+
+.upload-area.dragover {
+    border-color: var(--wow-gold);
+    background: var(--bg-tertiary);
+}
+
+.upload-area input {
+    display: none;
+}
+
+.upload-hint {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.upload-preview {
+    margin-top: var(--space-lg);
+    padding: var(--space-lg);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.upload-preview h3 {
+    color: var(--wow-gold);
+    margin-bottom: var(--space-md);
+}
+
+.upload-preview pre {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: var(--space-md);
+    overflow: auto;
+    max-height: 300px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.upload-preview .roster-actions {
+    margin-top: var(--space-md);
+}
+
+/* Responsive for Roster */
+@media (max-width: 1024px) {
+    .roster-table th:nth-child(6),
+    .roster-table td:nth-child(6),
+    .roster-table th:nth-child(8),
+    .roster-table td:nth-child(8) {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .roster-stats {
+        gap: var(--space-md);
+    }
+
+    .stat-card {
+        min-width: 100px;
+        padding: var(--space-sm) var(--space-md);
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .filter-buttons {
+        gap: var(--space-xs);
+    }
+
+    .filter-btn {
+        padding: var(--space-xs) var(--space-sm);
+        font-size: 0.75rem;
+    }
+
+    .roster-table th:nth-child(5),
+    .roster-table td:nth-child(5),
+    .roster-table th:nth-child(7),
+    .roster-table td:nth-child(7) {
+        display: none;
+    }
+
+    .roster-table .col-name {
+        min-width: 120px;
+    }
+
+    .roster-table .col-zone {
+        display: none;
+    }
+
+    .roster-table .col-note {
+        min-width: 150px;
+        max-width: 200px;
+    }
+
+    .roster-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .roster-actions .btn {
+        width: 100%;
+    }
+}
