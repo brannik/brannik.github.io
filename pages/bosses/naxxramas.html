@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Naxxramas Boss Tactics - Complete encounter guides for all 15 bosses in Naxxramas 10/25 for WoW 3.3.5a">
+    <title>Naxxramas - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="ulduar.html">Ulduar</a></li>
+                        <li><a href="toc.html">Trial of the Crusader</a></li>
+                        <li><a href="naxxramas.html">Naxxramas</a></li>
+                        <li><a href="os.html">Obsidian Sanctum</a></li>
+                        <li><a href="eoe.html">Eye of Eternity</a></li>
+                        <li><a href="voa.html">Vault of Archavon</a></li>
+                        <li><a href="onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../classes/druid.html">Druid</a></li>
+                        <li><a href="../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../classes/mage.html">Mage</a></li>
+                        <li><a href="../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../classes/priest.html">Priest</a></li>
+                        <li><a href="../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../bosses/index.html">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Naxxramas</span>
+                </nav>
+                <h1>Naxxramas</h1>
+                <p class="page-subtitle">Classic floating necropolis - 15 bosses, 4 wings + Frostwyrm Lair, entry-level WotLK raid</p>
+            </div>
+        </section>
+
+        <section class="raid-intro">
+            <div class="container">
+                <div class="raid-info-grid">
+                    <div class="raid-info">
+                        <h3>Raid Overview</h3>
+                        <ul>
+                            <li><strong>Location:</strong> Dragonblight, Northrend</li>
+                            <li><strong>Level:</strong> 80</li>
+                            <li><strong>Bosses:</strong> 15</li>
+                            <li><strong>Sizes:</strong> 10/25</li>
+                            <li><strong>Wings:</strong> Arachnid, Plague, Military, Construct, Frostwyrm Lair</li>
+                        </ul>
+                    </div>
+                    <div class="raid-info">
+                        <h3>Wing Structure</h3>
+                        <p>Can be done in any order. Each wing ends with a boss unlocking Frostwyrm Lair.</p>
+                        <ul>
+                            <li>Arachnid Quarter (3 bosses)</li>
+                            <li>Plague Quarter (3 bosses)</li>
+                            <li>Military Quarter (3 bosses)</li>
+                            <li>Construct Quarter (4 bosses)</li>
+                            <li>Frostwyrm Lair (2 bosses)</li>
+                        </ul>
+                    </div>
+                    <div class="raid-info">
+                        <h3>Key Rewards</h3>
+                        <ul>
+                            <li>Tier 7 (Valorous) - 10/25</li>
+                            <li>Tier 7.5 (Heroic not in WotLK)</li>
+                            <li>Key to the Focusing Iris (Malygos)</li>
+                            <li>Achievement: The Dedicated Few</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-list">
+            <div class="container">
+                <h2>Boss Encounters</h2>
+
+                <!-- Arachnid Quarter -->
+                <h3 class="wing-title">🕷️ Arachnid Quarter</h3>
+                <div class="boss-grid">
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">1</span>
+                            <h3>Anub'Rekhan</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Impale:</strong> Tank hit - heal through</li>
+                                <li><strong>Locust Swarm:</strong> Massive AoE - run out</li>
+                                <li><strong>Corpse Scarabs:</strong> Spawn from corpses - AoE</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Tank in corner, raid at max range</li>
+                                <li>Run out for Locust Swarm</li>
+                                <li>AoE Scarabs quickly</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">2</span>
+                            <h3>Grand Widow Faerlina</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Rain of Fire:</strong> Avoid green circles</li>
+                                <li><strong>Poison Bolt Volley:</strong> Interrupt</li>
+                                <li><strong>Worshippers:</strong> Kill to remove Enrage</li>
+                                <li><strong>Enrage:</strong> Massive damage - kill worshipper</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Kill Worshippers to remove Enrage</li>
+                                <li>Interrupt Poison Bolt Volley</li>
+                                <li>Move from Rain of Fire</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">3</span>
+                            <h3>Maexxna</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Web Wrap:</strong> Random player cocooned - free</li>
+                                <li><strong>Web Spray:</strong> Stuns raid - pre-hot</li>
+                                <li><strong>Necrotic Poison:</strong> Tank DoT</li>
+                                <li><strong>Spider Adds:</strong> Spawn at 30% - AoE</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Free Web Wrapped players fast</li>
+                                <li>Pre-HoT for Web Spray</li>
+                                <li>30%: Burn boss, AoE spiders</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Plague Quarter -->
+                <h3 class="wing-title">☠️ Plague Quarter</h3>
+                <div class="boss-grid">
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">4</span>
+                            <h3>Noth the Plaguebringer</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Teleport:</strong> Ports to balcony - adds spawn</li>
+                                <li><strong>Curse of the Plaguebringer:</strong> Decurse</li>
+                                <li><strong>Blink:</strong> Returns to floor</li>
+                                <li><strong>Plague:</strong> DoT on raid</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Ranged on balcony for adds</li>
+                                <li>Decurse Curse immediately</li>
+                                <li>Melee stay on boss</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">5</span>
+                            <h3>Heigan the Unclean</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Dance:</strong> Floor eruptions - follow safe pattern</li>
+                                <li><strong>Decrepit Fever:</strong> DoT - decurse</li>
+                                <li><strong>Teleport:</strong> To platform - adds</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Learn the dance pattern (safe spots)</li>
+                                <li>Decurse Fever</li>
+                                <li>Ranged kill adds on platform</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">6</span>
+                            <h3>Loatheb</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Necrotic Aura:</strong> Healing reduced 100%</li>
+                                <li><strong>Fungal Bloom:</strong> Spores - healers get burst heal</li>
+                                <li><strong>Inevitable Doom:</strong> Stacking DoT on raid</li>
+                                <li><strong>Spore Losers:</strong> 18 sec heal window</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Healer rotation on spores</li>
+                                <li>Bandages/Healthstones for raid</li>
+                                <li>DPS race before Doom kills</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Military Quarter -->
+                <h3 class="wing-title">⚔️ Military Quarter</h3>
+                <div class="boss-grid">
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">7</span>
+                            <h3>Instructor Razuvious</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Mind Control:</strong> MC students (25: 2, 10: 1)</li>
+                                <li><strong>Jagged Knife:</strong> Tank swap</li>
+                                <li><strong>Shout:</strong> Interruptible</li>
+                                <li><strong>Students:</strong> Tank boss, taunt, shout</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Priests MC students</li>
+                                <li>Students tank, taunt, interrupt</li>
+                                <li>Rotate MC before breaks</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">8</span>
+                            <h3>Gothik the Harvester</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Two Rooms:</strong> Live side / Dead side</li>
+                                <li><strong>Adds:</strong> Trainees, Death Knights, Riders</li>
+                                <li><strong>Gothik:</strong> Comes down at 4:30 / %</li>
+                                <li><strong>Riders:</strong> Dead side - tank/heal</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Split raid: Live/Dead sides</li>
+                                <li>Kill adds fast</li>
+                                <li>Dead side: Tank Riders</li>
+                                <li>Gothik: Tank & spank</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">9</span>
+                            <h3>The Four Horsemen</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Four Bosses:</strong> Thane, Mograine, Blaumeux, Zeliek</li>
+                                <li><strong>Marks:</strong> Stacking debuffs - rotate tanks</li>
+                                <li><strong>Void Zones:</strong> Blaumeux - avoid</li>
+                                <li><strong>Meteor:</strong> Zeliek - spread</li>
+                                <li><strong>Holy Wrath:</strong> Mograine - interrupt</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>4 tanks (25), 2-3 tanks (10)</li>
+                                <li>Rotate tanks every 3-4 marks</li>
+                                <li>Position bosses in corners</li>
+                                <li>Avoid void zones/meteor</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Construct Quarter -->
+                <h3 class="wing-title">🤖 Construct Quarter</h3>
+                <div class="boss-grid">
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">10</span>
+                            <h3>Patchwerk</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Hateful Strike:</strong> Hits #2 threat - OT soak</li>
+                                <li><strong>Enrage:</strong> 6 min hard enrage</li>
+                                <li><strong>Pure DPS/Healing Check</strong></li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>OT stays #2 threat</li>
+                                <li>Healers: MT + OT focus</li>
+                                <li>Max DPS, hit enrage timer</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">11</span>
+                            <h3>Grobbulus</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Mutating Injection:</strong> Run out, drops cloud</li>
+                                <li><strong>Poison Cloud:</strong> Left behind - avoid</li>
+                                <li><strong>Slime Spray:</strong> Cone - tank only</li>
+                                <li><strong>Falling Slime:</strong> Adds from clouds</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Injection: Run to wall, drop cloud</li>
+                                <li>Kite boss around room</li>
+                                <li>Don't stack clouds</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">12</span>
+                            <h3>Gluth</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Decimate:</strong> Reduces HP to 5% - heal fast</li>
+                                <li><strong>Zombie Chow:</strong> Adds - kite, don't kill</li>
+                                <li><strong>Enrage:</strong> At 5% - burn</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Pre-hot for Decimate</li>
+                                <li>Kite Zombie Chow (don't kill)</li>
+                                <li>5%: Heroism, burn</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">13</span>
+                            <h3>Thaddius</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Two Platforms:</strong> Feugen & Stalagg</li>
+                                <li><strong>Polarity:</strong> Positive/Negative - same = damage</li>
+                                <li><strong>Magnetic Pull:</strong> Switch platforms</li>
+                                <li><strong>Chain Lightning:</strong> Jump - spread</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Split raid: Positive/Negative groups</li>
+                                <li>Jump on Magnetic Pull</li>
+                                <li>Same polarity = buff, Opposite = death</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Frostwyrm Lair -->
+                <h3 class="wing-title">🐉 Frostwyrm Lair</h3>
+                <div class="boss-grid">
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">14</span>
+                            <h3>Sapphiron</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Key Mechanics</h4>
+                            <ul>
+                                <li><strong>Frost Aura:</strong> Constant raid damage</li>
+                                <li><strong>Blizzard:</strong> Ice on ground - move</li>
+                                <li><strong>Ice Block:</strong> Random - LoS behind</li>
+                                <li><strong>Life Drain:</strong> Tank heal</li>
+                                <li><strong>Deep Breath:</strong> Hide behind Ice Blocks</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>Spread for Blizzard</li>
+                                <li>Deep Breath: Hide behind frozen players</li>
+                                <li>Heal through Frost Aura</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="boss-card">
+                        <header>
+                            <span class="boss-num">15</span>
+                            <h3>Kel'Thuzad</h3>
+                        </header>
+                        <div class="boss-mechanics">
+                            <h4>Phase 1: Adds</h4>
+                            <ul>
+                                <li>Kill waves of adds (Abbomination, Soul Weaver, etc.)</li>
+                                <li>MC on players (25-man)</li>
+                            </ul>
+                            <h4>Phase 2: Kel'Thuzad</h4>
+                            <ul>
+                                <li><strong>Frost Blast:</strong> Ice block - heal</li>
+                                <li><strong>Detonate Mana:</strong> Mana users - spread</li>
+                                <li><strong>Shadow Fissure:</strong> Black zones - move</li>
+                                <li><strong>Chains of Kel'Thuzad:</strong> MC - break</li>
+                                <li><strong>Guardians:</strong> 2 adds - off-tank</li>
+                            </ul>
+                        </div>
+                        <div class="boss-tips">
+                            <h4>Strategy</h4>
+                            <ul>
+                                <li>P1: AoE adds, break MC</li>
+                                <li>P2: Spread for Detonate Mana</li>
+                                <li>Move from Fissures</li>
+                                <li>Break Chains (DPS)</li>
+                                <li>OT: Guardians</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="naxx-loot">
+            <div class="container">
+                <h2>Notable Loot</h2>
+                <div class="loot-categories">
+                    <div class="loot-category">
+                        <h3>Tier 7 Sets</h3>
+                        <p>Valorous (10-man) ilvl 200. Valorous (25-man) ilvl 213. Tokens from bosses + Emblem of Heroism/Valor.</p>
+                    </div>
+                    <div class="loot-category">
+                        <h3>Key Weapons</h3>
+                        <p>Betrayal (25), Rimefang's Claw (10), Turning Tide (Kel'Thuzad), various caster weapons.</p>
+                    </div>
+                    <div class="loot-category">
+                        <h3>Key to the Focusing Iris</h3>
+                        <p>Drops from Sapphiron - starts Malygos (Eye of Eternity) attunement questline.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../classes/index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="ulduar.html">Ulduar</a></li>
+                    <li><a href="toc.html">Trial of the Crusader</a></li>
+                    <li><a href="naxxramas.html">Naxxramas</a></li>
+                    <li><a href="ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+</body>
+</html>

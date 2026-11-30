@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mage Class Guide for WoW 3.3.5a - Arcane, Fire, Frost specs, rotations, talents, and gear">
+    <title>Mage Guide - WoW 3.3.5a Class Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="index.html" class="nav-link active">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="deathknight.html">Death Knight</a></li>
+                        <li><a href="druid.html">Druid</a></li>
+                        <li><a href="hunter.html">Hunter</a></li>
+                        <li><a href="mage.html">Mage</a></li>
+                        <li><a href="paladin.html">Paladin</a></li>
+                        <li><a href="priest.html">Priest</a></li>
+                        <li><a href="rogue.html">Rogue</a></li>
+                        <li><a href="shaman.html">Shaman</a></li>
+                        <li><a href="warlock.html">Warlock</a></li>
+                        <li><a href="warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="index.html">Class Guides</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Mage</span>
+                </nav>
+                <h1>Mage</h1>
+                <p class="page-subtitle">Master of arcane - Arcane, Fire, Frost specs</p>
+            </div>
+        </section>
+
+        <section class="class-overview">
+            <div class="container">
+                <div class="spec-tabs">
+                    <button class="spec-tab active" data-spec="arcane">Arcane</button>
+                    <button class="spec-tab" data-spec="fire">Fire</button>
+                    <button class="spec-tab" data-spec="frost">Frost</button>
+                    <button class="spec-tab" data-spec="general">General</button>
+                </div>
+
+                <div class="spec-content">
+                    <!-- Arcane -->
+                    <div class="spec-panel active" id="spec-arcane">
+                        <h2>Arcane Mage</h2>
+                        <p class="spec-desc">Mana management spec. Arcane Blast stacking, Arcane Missiles procs, Evocation timing.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>57/3/11 or 57/14/0
+Key: Arcane Blast, Arcane Missiles, Missile Barrage, Evocation, Mana Gem</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Maintain Arcane Blast x4 stacks</li>
+                            <li>Arcane Missiles (Missile Barrage proc)</li>
+                            <li>Arcane Barrage (clear stacks / moving)</li>
+                            <li>Evocation (at ~40% mana)</li>
+                            <li>Mana Gem (on CD)</li>
+                            <li>Mirror Image (CD)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Haste (soft cap ~1000)</li>
+                            <li>Crit</li>
+                            <li>Spirit</li>
+                        </ol>
+
+                        <h3>Mana Management</h3>
+                        <ul>
+                            <li>AB x4 → AM (proc) → ABarr → Repeat</li>
+                            <li>Evocate at 40% mana, use Mana Gem on CD</li>
+                            <li>Bloodlust: Save Evocate for after</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fire -->
+                    <div class="spec-panel" id="spec-fire">
+                        <h2>Fire Mage</h2>
+                        <p class="spec-desc">Crit/DoT spec. Living Bomb, Hot Streak (instant Pyro), Combustion, Ignite spreading.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>18/53/0
+Key: Living Bomb, Hot Streak, Combustion, Pyroblast, Improved Scorch</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Living Bomb (on CD, 1 target)</li>
+                            <li>Pyroblast (Hot Streak proc)</li>
+                            <li>Fireball (filler)</li>
+                            <li>Combustion (on CD, with Ignite up)</li>
+                            <li>Scorch (apply debuff)</li>
+                            <li>Flamestrike / Blast Wave (AoE)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Crit (soft cap ~33% with buffs)</li>
+                            <li>Haste</li>
+                            <li>Spirit</li>
+                        </ol>
+
+                        <h3>Combustion Tips</h3>
+                        <ul>
+                            <li>Use with strong Ignite + Living Bomb</li>
+                            <li>Spread with Impact (if talented)</li>
+                            <li>Don't clip Living Bomb</li>
+                        </ul>
+                    </div>
+
+                    <!-- Frost -->
+                    <div class="spec-panel" id="spec-frost">
+                        <h2>Frost Mage</h2>
+                        <p class="spec-desc">Control/survival spec. Fingers of Frost, Brain Freeze, Frozen Orb, Water Elemental. Best PvP/survival.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>0/15/56
+Key: Frostbolt, Ice Lance, Fingers of Frost, Brain Freeze, Frozen Orb, Water Elemental</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Frostbolt (filler)</li>
+                            <li>Ice Lance (Fingers of Frost proc)</li>
+                            <li>Brain Freeze → Frostfire Bolt</li>
+                            <li>Frozen Orb (on CD)</li>
+                            <li>Deep Freeze (stun / FoF)</li>
+                            <li>Water Elemental (pet)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                            <li>Spirit</li>
+                        </ol>
+                    </div>
+
+                    <!-- General -->
+                    <div class="spec-panel" id="spec-general">
+                        <h2>General Mage Info</h2>
+
+                        <h3>Races</h3>
+                        <ul>
+                            <li><strong>Alliance:</strong> Human (Spirit), Gnome (Int), Draenei (Hit), Dwarf (Stoneform)</li>
+                            <li><strong>Horde:</strong> Troll (Berserking), Blood Elf (Arcane Torrent), Undead (WotF), Goblin (3.3.5: N/A)</li>
+                        </ul>
+
+                        <h3>Professions</h3>
+                        <ul>
+                            <li><strong>Tailoring:</strong> Lightweave Embroidery (proc SP)</li>
+                            <li><strong>Jewelcrafting:</strong> 3x Dragon's Eye</li>
+                            <li><strong>Engineering:</strong> Glove enchant, Hyperspeed Accelerators</li>
+                            <li><strong>Enchanting:</strong> Ring enchants</li>
+                        </ul>
+
+                        <h3>Key Utility</h3>
+                        <ul>
+                            <li><strong>Counterspell:</strong> Interrupt (24 sec)</li>
+                            <li><strong>Spellsteal:</strong> Steal buffs</li>
+                            <li><strong>Remove Curse:</strong> Decurse</li>
+                            <li><strong>Polymorph:</strong> CC (30 sec)</li>
+                            <li><strong>Blink:</strong> Teleport forward</li>
+                            <li><strong>Ice Block:</strong> Immunity (3 min)</li>
+                            <li><strong>Slow Fall:</strong> Fall damage</li>
+                            <li><strong>Portals/Teleports:</strong> Major cities</li>
+                            <li><strong>Conjure Food/Water:</strong> Mana/HP</li>
+                            <li><strong>Focus Magic:</strong> Crit buff (5 min)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.spec-tab');
+            const panels = document.querySelectorAll('.spec-panel');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('spec-' + this.dataset.spec).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

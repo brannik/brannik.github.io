@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rogue Class Guide for WoW 3.3.5a - Assassination, Combat, Subtlety specs, rotations, talents, and gear">
+    <title>Rogue Guide - WoW 3.3.5a Class Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="index.html" class="nav-link active">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="deathknight.html">Death Knight</a></li>
+                        <li><a href="druid.html">Druid</a></li>
+                        <li><a href="hunter.html">Hunter</a></li>
+                        <li><a href="mage.html">Mage</a></li>
+                        <li><a href="paladin.html">Paladin</a></li>
+                        <li><a href="priest.html">Priest</a></li>
+                        <li><a href="rogue.html">Rogue</a></li>
+                        <li><a href="shaman.html">Shaman</a></li>
+                        <li><a href="warlock.html">Warlock</a></li>
+                        <li><a href="warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="index.html">Class Guides</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Rogue</span>
+                </nav>
+                <h1>Rogue</h1>
+                <p class="page-subtitle">Pure melee DPS - Assassination, Combat, Subtlety</p>
+            </div>
+        </section>
+
+        <section class="class-overview">
+            <div class="container">
+                <div class="spec-tabs">
+                    <button class="spec-tab active" data-spec="assn">Assassination</button>
+                    <button class="spec-tab" data-spec="combat">Combat</button>
+                    <button class="spec-tab" data-spec="sub">Subtlety</button>
+                    <button class="spec-tab" data-spec="general">General</button>
+                </div>
+
+                <div class="spec-content">
+                    <!-- Assassination -->
+                    <div class="spec-panel active" id="spec-assn">
+                        <h2>Assassination Rogue</h2>
+                        <p class="spec-desc">Poison/Dot spec. Mutilate, Envenom, Rupture, Vendetta. High sustained single target.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>51/13/7
+Key: Mutilate, Envenom, Rupture, Vendetta, Cut to the Chase, Hunger for Blood</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Slice and Dice (maintain)</li>
+                            <li>Rupture (maintain, 5 CP)</li>
+                            <li>Hunger for Blood (maintain)</li>
+                            <li>Envenom (5 CP)</li>
+                            <li>Mutilate (CP builder)</li>
+                            <li>Vendetta (on CD)</li>
+                            <li>Fan of Knives (AoE)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263) / Expertise (26 / 214)</li>
+                            <li>Agility</li>
+                            <li>Armor Penetration</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                        </ol>
+
+                        <h3>Poisons</h3>
+                        <ul>
+                            <li>MH: Instant Poison IX</li>
+                            <li>OH: Deadly Poison IX</li>
+                        </ul>
+                    </div>
+
+                    <!-- Combat -->
+                    <div class="spec-panel" id="spec-combat">
+                        <h2>Combat Rogue</h2>
+                        <p class="spec-desc">Sword/Axe spec. Bandit's Guile, Revealing Strike, Killing Spree, Adrenaline Rush. Strong cleave/AoE.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>20/51/0
+Key: Sinister Strike, Revealing Strike, Eviscerate, Killing Spree, Adrenaline Rush, Bandit's Guile</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Slice and Dice (maintain)</li>
+                            <li>Revealing Strike (maintain)</li>
+                            <li>Killing Spree (on CD)</li>
+                            <li>Adrenaline Rush (on CD)</li>
+                            <li>Eviscerate (5 CP)</li>
+                            <li>Sinister Strike (CP builder)</li>
+                            <li>Fan of Knives (AoE)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263) / Expertise (26 / 214)</li>
+                            <li>Agility</li>
+                            <li>Armor Penetration (cap)</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                        </ol>
+
+                        <h3>Bandit's Guile</h3>
+                        <ul>
+                            <li>Shallow Insight → Moderate → Deep Insight</li>
+                            <li>Deep Insight: Maximum damage, use CDs here</li>
+                            <li>Resets after 15 sec without SS/RS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Subtlety -->
+                    <div class="spec-panel" id="spec-sub">
+                        <h2>Subtlety Rogue</h2>
+                        <p class="spec-desc">Control/burst spec. Shadow Dance, Find Weakness, Hemorrhage, Recuperate. High skill ceiling.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>10/3/58
+Key: Shadow Dance, Find Weakness, Hemorrhage, Backstab, Ambush, Recuperate, Premeditation</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Slice and Dice (maintain)</li>
+                            <li>Recuperate (maintain)</li>
+                            <li>Shadow Dance (on CD) → Ambush spam</li>
+                            <li>Hemorrhage (bleed)</li>
+                            <li>Backstab (behind, Find Weakness)</li>
+                            <li>Eviscerate (5 CP)</li>
+                            <li>Premeditation (2 CP opener)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (8% / 263) / Expertise (26 / 214)</li>
+                            <li>Agility</li>
+                            <li>Armor Penetration</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                        </ol>
+                    </div>
+
+                    <!-- General -->
+                    <div class="spec-panel" id="spec-general">
+                        <h2>General Rogue Info</h2>
+
+                        <h3>Races</h3>
+                        <ul>
+                            <li><strong>Alliance:</strong> Human (Spirit), Gnome (Escape Artist), Night Elf (Shadowmeld), Dwarf (Stoneform)</li>
+                            <li><strong>Horde:</strong> Orc (Blood Fury), Troll (Berserking), Undead (WotF), Blood Elf (Arcane Torrent)</li>
+                        </ul>
+
+                        <h3>Professions</h3>
+                        <ul>
+                            <li><strong>Engineering:</strong> Glove enchant, Nitro Boosts (best)</li>
+                            <li><strong>Jewelcrafting:</strong> 3x Dragon's Eye</li>
+                            <li><strong>Blacksmithing:</strong> 2 extra sockets</li>
+                            <li><strong>Leatherworking:</strong> Fur Lining</li>
+                        </ul>
+
+                        <h3>Key Utility</h3>
+                        <ul>
+                            <li><strong>Kick:</strong> Interrupt (10 sec)</li>
+                            <li><strong>Tricks of the Trade:</strong> Threat transfer (30 sec)</li>
+                            <li><strong>Vanish:</strong> Stealth / drop combat (3 min)</li>
+                            <li><strong>Cloak of Shadows:</strong> Spell immunity (1 min)</li>
+                            <li><strong>Evasion:</strong> Dodge melee (2 min)</li>
+                            <li><strong>Blind:</strong> CC (2 min)</li>
+                            <li><strong>Sap:</strong> CC (30 sec)</li>
+                            <li><strong>Dismantle:</strong> Disarm (1 min)</li>
+                            <li><strong>Smoke Bomb:</strong> LoS break (3 min)</li>
+                            <li><strong>Feint:</strong> -50% AoE (10 sec)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.spec-tab');
+            const panels = document.querySelectorAll('.spec-panel');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('spec-' + this.dataset.spec).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

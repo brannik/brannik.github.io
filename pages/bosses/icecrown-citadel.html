@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Icecrown Citadel Boss Tactics - Complete encounter guides for all 12 bosses in ICC 10/25 Normal and Heroic for WoW 3.3.5a">
+    <title>Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="ulduar.html">Ulduar</a></li>
+                        <li><a href="toc.html">Trial of the Crusader</a></li>
+                        <li><a href="naxxramas.html">Naxxramas</a></li>
+                        <li><a href="os.html">Obsidian Sanctum</a></li>
+                        <li><a href="eoe.html">Eye of Eternity</a></li>
+                        <li><a href="voa.html">Vault of Archavon</a></li>
+                        <li><a href="onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../classes/druid.html">Druid</a></li>
+                        <li><a href="../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../classes/mage.html">Mage</a></li>
+                        <li><a href="../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../classes/priest.html">Priest</a></li>
+                        <li><a href="../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current" data-i18n="raids.icecrownCitadel">Icecrown Citadel</span>
+                </nav>
+                <h1 data-i18n="raids.icecrownCitadel">Icecrown Citadel</h1>
+                <p class="page-subtitle">The Frozen Throne awaits - 12 bosses, ICC Buff up to 30%, Shadowmourne legendary</p>
+            </div>
+        </section>
+
+        <section class="raid-intro">
+            <div class="container">
+                <div class="raid-info-grid">
+                    <div class="raid-info">
+                        <h3>Raid Overview</h3>
+                        <ul>
+                            <li><strong>Location:</strong> Icecrown, Northrend</li>
+                            <li><strong>Level:</strong> 80</li>
+                            <li><strong>Bosses:</strong> 12</li>
+                            <li><strong>Sizes:</strong> 10/25 Normal & Heroic</li>
+                            <li><strong>Lockout:</strong> Shared with Ruby Sanctum</li>
+                        </ul>
+                    </div>
+                    <div class="raid-info">
+                        <h3>ICC Progressive Buff</h3>
+                        <p>Starting at 5% and increasing by 5% every ~month up to 30% increased Health, Damage, and Healing. Affects all ICC bosses.</p>
+                        <ul>
+                            <li>5% → 10% → 15% → 20% → 25% → 30%</li>
+                            <li>Can be disabled at Light's Hammer teleporter</li>
+                            <li>Does NOT affect Ruby Sanctum</li>
+                        </ul>
+                    </div>
+                    <div class="raid-info">
+                        <h3>Key Rewards</h3>
+                        <ul>
+                            <li>Tier 10 (Sanctified) - 25H tokens</li>
+                            <li>Tier 10 (Normal) - 10/25N tokens</li>
+                            <li><strong>Shadowmourne</strong> - Legendary axe</li>
+                            <li>Invincible (25H LK mount)</li>
+                            <li>Numerous achievement mounts</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-list">
+            <div class="container">
+                <h2>Boss Encounters</h2>
+                <div class="boss-grid">
+                    <a href="icecrown-citadel/marrowgar.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">1</span>
+                                <h3>Lord Marrowgar</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Bone Spike Graveyard</strong> - Impales players</p>
+                                <p><strong>Bone Storm</strong> - Whirlwind, run away</p>
+                                <p><strong>Coldflame</strong> - Blue fire lines</p>
+                                <p><strong>Saber Lash</strong> - Cleave, stack tanks</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/deathwhisper.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">2</span>
+                                <h3>Lady Deathwhisper</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Mana Shield</strong> - Burn to 0 for P2</p>
+                                <p><strong>Adds</strong> - Cultists, Fanatics, Adherents</p>
+                                <p><strong>Dominate Mind</strong> - MC players</p>
+                                <p><strong>Death and Decay</strong> - Green circles</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/gunship.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">3</span>
+                                <h3>Gunship Battle</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Vehicle Fight</strong> - Cannons</p>
+                                <p><strong>Boarding Parties</strong> - Kill adds</p>
+                                <p><strong>Battle Mages</strong> - Freeze cannons</p>
+                                <p><strong>Rocket Artillery</strong> - Fire on deck</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/saurfang.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">4</span>
+                                <h3>Deathbringer Saurfang</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Blood Power</strong> - Spawns Beasts at 100</p>
+                                <p><strong>Mark of Fallen Champion</strong> - Links 2 players</p>
+                                <p><strong>Boiling Blood</strong> - DoT on marked</p>
+                                <p><strong>Blood Beasts</strong> - Kite, don't let hit</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/festergut.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">5</span>
+                                <h3>Festergut</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Gas Spore</strong> - Stack for inoculate</p>
+                                <p><strong>Pungent Blight</strong> - Need 3 inoculates</p>
+                                <p><strong>Vile Gas</strong> - Spread out</p>
+                                <p><strong>Gastric Bloat</strong> - Tank swap 8-9</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/rotface.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">6</span>
+                                <h3>Rotface</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Mutated Infection</strong> - Run to OT</p>
+                                <p><strong>Little Oozes</strong> - Merge to Big Ooze</p>
+                                <p><strong>Big Ooze</strong> - Explodes at 5</p>
+                                <p><strong>Slime Spray</strong> - Cone AoE</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/putricide.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">7</span>
+                                <h3>Professor Putricide</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>P1</strong> - Tank Putricide, avoid Goo/Gas</p>
+                                <p><strong>P2</strong> - Ooze adds, kill/kite</p>
+                                <p><strong>P3</strong> - Burn boss, Heroism</p>
+                                <p><strong>Unbound Plague</strong> - Pass quickly</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/bpc.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">8</span>
+                                <h3>Blood Prince Council</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Three Princes</strong> - One empowered</p>
+                                <p><strong>Valanar</strong> - Kinetic Bombs, Shock Vortex</p>
+                                <p><strong>Keleseth</strong> - Shadow Lances (ranged tank)</p>
+                                <p><strong>Taldaram</strong> - Conjure Flame, Sparks</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/lanathel.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">9</span>
+                                <h3>Blood-Queen Lana'thel</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Essence of Blood Queen</strong> - Vampire chain</p>
+                                <p><strong>Pact of Darkfallen</strong> - Link players</p>
+                                <p><strong>Swarming Shadows</strong> - Fire trail</p>
+                                <p><strong>Bloodbolt Whirl</strong> - Spread out</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/valithria.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">10</span>
+                                <h3>Valithria Dreamwalker</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>Heal Boss</strong> - To 100%</p>
+                                <p><strong>Portals</strong> - Healers enter, buff healing</p>
+                                <p><strong>Suppressors</strong> - Ranged kill</p>
+                                <p><strong>Blazing Skeletons</strong> - Melee kill</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/sindragosa.html" class="boss-card-link">
+                        <article class="boss-card">
+                            <header>
+                                <span class="boss-num">11</span>
+                                <h3>Sindragosa</h3>
+                                <span class="boss-diff">Normal / Heroic</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>P1 Ground</strong> - Frost Breath, Unchained Magic</p>
+                                <p><strong>Instability</strong> - Stacks on casters</p>
+                                <p><strong>P2 Air</strong> - Ice Tombs, Frost Beacons</p>
+                                <p><strong>Mystic Buffet</strong> - Stacks on all</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+
+                    <a href="icecrown-citadel/lich-king.html" class="boss-card-link lich-king-card">
+                        <article class="boss-card lich-king">
+                            <header>
+                                <span class="boss-num">12</span>
+                                <h3>The Lich King</h3>
+                                <span class="boss-diff">Normal / Heroic (25H = Shadowmourne)</span>
+                            </header>
+                            <div class="boss-preview">
+                                <p><strong>P1</strong> - Necrotic Plague, Infest, Horror, Ghouls</p>
+                                <p><strong>T1</strong> - Remorseless Winter, Raging Spirits</p>
+                                <p><strong>P2</strong> - Val'kyr, Defile, Soul Reaper, Infest</p>
+                                <p><strong>T2</strong> - More Spirits, faster</p>
+                                <p><strong>P3</strong> - Vile Spirits, Harvest Soul, Defile, Val'kyr</p>
+                            </div>
+                            <span class="card-link-text">View Tactics →</span>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="icc-loot">
+            <div class="container">
+                <h2>Notable Loot</h2>
+                <div class="loot-categories">
+                    <div class="loot-category">
+                        <h3>Shadowmourne (Legendary)</h3>
+                        <p>25H Lich King only. Questline: Shattered Frostmourne → Shadow's Edge → Shadowmourne. Requires 50 Shadowfrost Shards (25H ICC), Primordial Saronite, Blood Infusion.</p>
+                    </div>
+                    <div class="loot-category">
+                        <h3>Tier 10 Sets</h3>
+                        <p>Sanctified (25H): Item level 277. Normal (10/25N): Item level 264/251. Tokens from bosses + Emblem of Frost.</p>
+                    </div>
+                    <div class="loot-category">
+                        <h3>Invincible Mount</h3>
+                        <p>25H Lich King drop (0.1-1% chance). Flying skeletal mount.</p>
+                    </div>
+                    <div class="loot-category">
+                        <h3>Dislodged Foreign Object</h3>
+                        <p>ICC 25H trinket - Best in slot for most casters. 264 ilvl.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../classes/index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="ulduar.html">Ulduar</a></li>
+                    <li><a href="toc.html">Trial of the Crusader</a></li>
+                    <li><a href="naxxramas.html">Naxxramas</a></li>
+                    <li><a href="ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+</body>
+</html>

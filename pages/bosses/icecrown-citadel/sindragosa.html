@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sindragosa Tactics - Icecrown Citadel Boss 11 for WoW 3.3.5a">
+    <title>Sindragosa - Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="icon" href="../../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../classes/druid.html">Druid</a></li>
+                        <li><a href="../../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../../classes/mage.html">Mage</a></li>
+                        <li><a href="../../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../../classes/priest.html">Priest</a></li>
+                        <li><a href="../../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../bis/druid.html">Druid</a></li>
+                        <li><a href="../../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../../bis/mage.html">Mage</a></li>
+                        <li><a href="../../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../../bis/priest.html">Priest</a></li>
+                        <li><a href="../../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../icecrown-citadel.html" data-i18n="raids.icecrownCitadel">Icecrown Citadel</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Sindragosa</span>
+                </nav>
+                <h1>Sindragosa</h1>
+                <p class="page-subtitle">Icecrown Citadel - Boss 11 | 10/25 Normal & Heroic</p>
+                <div class="boss-meta">
+                    <span class="meta-tag">Two Phases</span>
+                    <span class="meta-tag">Unchained Magic</span>
+                    <span class="meta-tag">Ice Tomb / Frost Beacon</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-overview">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3>Encounter Basics</h3>
+                        <ul>
+                            <li><strong>Location:</strong> The Frostwing Halls, ICC</li>
+                            <li><strong>Phase Count:</strong> 2 Phases (Ground/Air)</li>
+                            <li><strong>Raid Size:</strong> 10/25 (Normal/Heroic)</li>
+                            <li><strong>Enrage:</strong> 10 minutes</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Role Priorities</h3>
+                        <ul>
+                            <li><strong>Tanks:</strong> Taunt swap on Frost Breath, position for cleave</li>
+                            <li><strong>Healers:</strong> Permeating Chill, Mystic Buffet, Ice Tombs</li>
+                            <li><strong>Melee DPS:</strong> Frost Breath positioning, Ice Tomb breaking</li>
+                            <li><strong>Ranged DPS:</strong> Unchained Magic management, Frost Beacons</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Key Cooldowns</h3>
+                        <ul>
+                            <li><strong>Tank CDs:</strong> Frost Breath, Mystic Buffet stacks</li>
+                            <li><strong>Raid CDs:</strong> Ice Tombs, Frost Beacons</li>
+                            <li><strong>Personal:</strong> Unchained Magic, Instability</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 1: Ground Phase <span class="phase-hp">100% – 35%</span></h2>
+                    <div class="phase-duration">~5-6 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="1">
+                                    <span class="placeholder-icon">🐉</span>
+                                    <p>Phase 1 - Ground Positioning</p>
+                                    <p class="placeholder-note">Upload: sindragosa-p1-positioning.png</p>
+                                </div>
+                                <div class="slide-caption">Tank at edge. Ranged/healers spread for Frost Breath. Melee at max range behind.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="2">
+                                    <span class="placeholder-icon">❄️</span>
+                                    <p>Unchained Magic</p>
+                                    <p class="placeholder-note">Upload: sindragosa-unchained.png</p>
+                                </div>
+                                <div class="slide-caption">Casters get Unchained Magic. Stop casting at 4-5 stacks or blow up. Melee unaffected.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="3">
+                                    <span class="placeholder-icon">💨</span>
+                                    <p>Frost Breath</p>
+                                    <p class="placeholder-note">Upload: sindragosa-frost-breath.png</p>
+                                </div>
+                                <div class="slide-caption">Frontal cone. Tank only. Tank swap on stacks. Raid behind boss.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="sindragosa">‹</button>
+                                <span class="slide-counter">1 / 3</span>
+                                <button class="slide-btn next" data-target="sindragosa">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 1</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/frost_breath.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Frost Breath</h4>
+                                        <span class="spell-type frost">Frost • Cone</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Frontal cone attack. Tank only. Tank swap on Mystic Buffet stacks (5-6). Raid behind boss.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag tank">Tank Swap</span>
+                                    <span class="spell-tag frost">Frost</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/unchained_magic.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Unchained Magic</h4>
+                                        <span class="spell-type frost">Frost • Caster Debuff</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Casters gain stacks when casting. At 5+ stacks = massive damage to caster + raid. STOP CASTING at 4-5 stacks. Wait for stacks to drop.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag priority">Stop Casting</span>
+                                    <span class="spell-tag frost">Caster</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/permeating_chill.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Permeating Chill</h4>
+                                        <span class="spell-type frost">Frost • Raid AoE</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">AoE frost damage every 2s to entire raid. Increases over time. Healers: steady healing.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">AoE</span>
+                                    <span class="spell-tag heal">Healing</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/instability.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Instability</h4>
+                                        <span class="spell-type frost">Frost • Stacking</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Stacks on casters from Unchained Magic. Increases spell damage taken. Manage stacks by not casting.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">Stacks</span>
+                                    <span class="spell-tag caster">Caster</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 1</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Tank Positioning</h4>
+                                <ul>
+                                    <li>Tank at platform edge, facing away</li>
+                                    <li>Raid behind boss, spread for Frost Breath</li>
+                                    <li>Melee at max melee range behind</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Unchained Magic - Casters STOP</h4>
+                                <ul>
+                                    <li>Track Instability stacks (WeakAura!)</li>
+                                    <li>Stop casting at 4-5 stacks</li>
+                                    <li>Wait for stacks to drop to 0-1</li>
+                                    <li>Use instants (Ice Lance, Ice Nova, etc.)</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Tank Swap</h4>
+                                <ul>
+                                    <li>Swap at 5-6 Mystic Buffet stacks</li>
+                                    <li>New tank taunts immediately</li>
+                                    <li>Old tank moves out</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Permeating Chill</h4>
+                                <ul>
+                                    <li>Steady raid healing</li>
+                                    <li>Increases over time</li>
+                                    <li>Healer CDs for later P1</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-2">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 2: Air Phase <span class="phase-hp">35% – 0%</span></h2>
+                    <div class="phase-duration">~4-5 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="1">
+                                    <span class="placeholder-icon">✈️</span>
+                                    <p>Phase 2 - Air Phase Start</p>
+                                    <p class="placeholder-note">Upload: sindragosa-p2-start.png</p>
+                                </div>
+                                <div class="slide-caption">Sindragosa takes off. Ice Tombs + Frost Beacons spawn. Spread for Beacons.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="2">
+                                    <span class="placeholder-icon">🧊</span>
+                                    <p>Ice Tombs</p>
+                                    <p class="placeholder-note">Upload: sindragosa-ice-tombs.png</p>
+                                </div>
+                                <div class="slide-caption">4 players (10) / 5 players (25) frozen in tombs. Break OUT immediately. DPS tombs.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="3">
+                                    <span class="placeholder-icon">🔵</span>
+                                    <p>Frost Beacons</p>
+                                    <p class="placeholder-note">Upload: sindragosa-beacons.png</p>
+                                </div>
+                                <div class="slide-caption">Run to edge, drop beacon. Creates ice block. Don't stand in block. Spread out!</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="sindragosa2">‹</button>
+                                <span class="slide-counter">1 / 3</span>
+                                <button class="slide-btn next" data-target="sindragosa2">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 2</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/ice_tomb.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Ice Tomb</h4>
+                                        <span class="spell-type frost">Frost • Stun</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">4 players (10) / 5 players (25) encased in ice. Stunned. DPS MUST break tombs immediately. 10N: 4 tombs, 25N: 5 tombs, 25H: 5 tombs.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag priority">Break Tombs</span>
+                                    <span class="spell-tag frost">Stun</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/frost_beacon.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Frost Beacon</h4>
+                                        <span class="spell-type frost">Frost • Ground</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Targets random player. Run to room edge, drop beacon. Creates ice block on landing. Don't stand in block. 10N: 1 beacon, 25N/H: 2 beacons.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Run to Edge</span>
+                                    <span class="spell-tag frost">Ground</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/mystic_buffet.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Mystic Buffet</h4>
+                                        <span class="spell-type frost">Frost • Stacking</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Stacks on ALL players in P2. Increases frost damage taken. Loses stacks by breaking Line of Sight behind Ice Tombs.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">Stacks</span>
+                                    <span class="spell-tag los">LoS</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/frost_breath_p2.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Frost Breath (P2)</h4>
+                                        <span class="spell-type frost">Frost • Cone</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Sindragosa does Frost Breath in air. Targets random direction. Avoid cone.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">Avoid</span>
+                                    <span class="spell-tag frost">Cone</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 2</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card priority">
+                                <h4>Ice Tombs - Break Immediately</h4>
+                                <ul>
+                                    <li>All DPS switch to tombs immediately</li>
+                                    <li>Tombs have ~100k HP (10) / ~300k HP (25)</li>
+                                    <li>Stunned players take damage over time</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Frost Beacons - Run to Edge</h4>
+                                <ul>
+                                    <li>Targeted player: RUN to room edge</li>
+                                    <li>Drop beacon at wall</li>
+                                    <li>Don't stand in ice block</li>
+                                    <li>Spread out from other beacons</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Mystic Buffet Management</h4>
+                                <ul>
+                                    <li>Stacks increase frost damage taken</li>
+                                    <li>Break LoS behind Ice Tombs to drop stacks</li>
+                                    <li>Healers: Monitor stacks, raid CDs</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Positioning</h4>
+                                <ul>
+                                    <li>Spread for Frost Beacons</li>
+                                    <li>Group for Ice Tomb breaking</li>
+                                    <li>Watch for Frost Breath cone</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-reference">
+            <div class="container">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-card">
+                        <h3>Ice Tombs</h3>
+                        <ul>
+                            <li>10N: 4 tombs</li>
+                            <li>25N: 5 tombs</li>
+                            <li>25H: 5 tombs</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Frost Beacons</h3>
+                        <ul>
+                            <li>10N: 1 beacon</li>
+                            <li>25N: 2 beacons</li>
+                            <li>25H: 2 beacons</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Phase Transition</h3>
+                        <ul>
+                            <li>P1 → P2 at 35%</li>
+                            <li>Tear Gas style transition</li>
+                            <li>Sindragosa flies up</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Heroic Differences</h3>
+                        <ul>
+                            <li>More Frost Beacons</li>
+                            <li>Faster Ice Tombs</li>
+                            <li>Higher Mystic Buffet gain</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../../../pages/bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../../../pages/classes/index.html">Class Guides</a></li>
+                    <li><a href="../../../pages/bis/index.html">BiS Lists</a></li>
+                    <li><a href="../../../pages/macros/index.html">Macros</a></li>
+                    <li><a href="../../../pages/weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../../../pages/guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Icecrown Citadel</h4>
+                <ul>
+                    <li><a href="../icecrown-citadel.html">ICC Overview</a></li>
+                    <li><a href="marrowgar.html">Lord Marrowgar</a></li>
+                    <li><a href="deathwhisper.html">Lady Deathwhisper</a></li>
+                    <li><a href="gunship.html">Gunship Battle</a></li>
+                    <li><a href="saurfang.html">Deathbringer Saurfang</a></li>
+                    <li><a href="festergut.html">Festergut</a></li>
+                    <li><a href="rotface.html">Rotface</a></li>
+                    <li><a href="putricide.html">Professor Putricide</a></li>
+                    <li><a href="bpc.html">Blood Prince Council</a></li>
+                    <li><a href="lanathel.html">Blood-Queen Lana'thel</a></li>
+                    <li><a href="valithria.html">Valithria Dreamwalker</a></li>
+                    <li><a href="sindragosa.html">Sindragosa</a></li>
+                    <li><a href="lich-king.html">The Lich King</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+    <script src="../../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.slideshow-container').forEach(container => {
+                const slides = container.querySelectorAll('.slide');
+                const prevBtn = container.queryester('.slide-btn.prev');
+                const nextBtn = container.querySelector('.slide-btn.next');
+                const counter = container.querySelector('.slide-counter');
+                let current = 0;
+
+                function updateSlides() {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === current);
+                    });
+                    if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+                }
+
+                prevBtn?.addEventListener('click', () => {
+                    current = (current - 1 + slides.length) % slides.length;
+                    updateSlides();
+                });
+
+                nextBtn?.addEventListener('click', () => {
+                    current = (current + 1) % slides.length;
+                    updateSlides();
+                });
+
+                container.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') {
+                        current = (current - 1 + slides.length) % slides.length;
+                        updateSlides();
+                    } else if (e.key === 'ArrowRight') {
+                        current = (current + 1) % slides.length;
+                        updateSlides();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

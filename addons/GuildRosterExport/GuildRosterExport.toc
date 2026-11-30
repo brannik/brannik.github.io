@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: GuildRosterExport
+## Version: 1.0.0
+## Author: brannik
+## Notes: Exports guild roster to JSON for web import. Type /gre to open.
+## SavedVariables: GuildRosterExportDB
+
+GuildRosterExport.lua

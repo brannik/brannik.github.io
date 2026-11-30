@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Lich King 25H Tactics - Phase-by-phase guide for Icecrown Citadel final boss in WoW 3.3.5a">
+    <title>The Lich King - Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="icon" href="../../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../classes/druid.html">Druid</a></li>
+                        <li><a href="../../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../../classes/mage.html">Mage</a></li>
+                        <li><a href="../../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../../classes/priest.html">Priest</a></li>
+                        <li><a href="../../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../bis/druid.html">Druid</a></li>
+                        <li><a href="../../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../../bis/mage.html">Mage</a></li>
+                        <li><a href="../../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../../bis/priest.html">Priest</a></li>
+                        <li><a href="../../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../icecrown-citadel.html" data-i18n="raids.icecrownCitadel">Icecrown Citadel</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">The Lich King</span>
+                </nav>
+                <h1>The Lich King</h1>
+                <p class="page-subtitle">Icecrown Citadel - Final Boss | 10/25 Normal & Heroic</p>
+                <div class="boss-meta">
+                    <span class="meta-tag">25H: Shadowmourne</span>
+                    <span class="meta-tag">ICC Buff: Up to 30%</span>
+                    <span class="meta-tag">Enrage: ~15 min</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-overview">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3>Encounter Basics</h3>
+                        <ul>
+                            <li><strong>Location:</strong> Frozen Throne, Icecrown Citadel</li>
+                            <li><strong>Phase Count:</strong> 3 Phases + 2 Transitions</li>
+                            <li><strong>Raid Size:</strong> 10/25 (Normal/Heroic)</li>
+                            <li><strong>Key Mechanic:</strong> Defile, Val'kyr, Vile Spirits</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Role Priorities</h3>
+                        <ul>
+                            <li><strong>Tanks:</strong> Soul Reaper CD, Soul Harvest tanking</li>
+                            <li><strong>Healers:</strong> Infest top-offs, Harvest Soul healing</li>
+                            <li><strong>Melee DPS:</strong> Defile running, Val'kyr DPS</li>
+                            <li><strong>Ranged DPS:</strong> Vile Spirit kiting, Val'kyr DPS</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Key Cooldowns</h3>
+                        <ul>
+                            <li><strong>Heroism/BL:</strong> Phase 3 or Transition 2</li>
+                            <li><strong>Raid CDs:</strong> Infest (P1), Val'kyr (P2), Vile Spirits (P3)</li>
+                            <li><strong>Tank CDs:</strong> Soul Reaper (35%), Soul Harvest</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 1 -->
+        <section class="phase-section" id="phase-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 1: The Prince <span class="phase-hp">100% – 70%</span></h2>
+                    <div class="phase-duration">~3-4 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="1">
+                                    <span class="placeholder-icon">📍</span>
+                                    <p>Phase 1 - Initial Positioning</p>
+                                    <p class="placeholder-note">Upload: p1-positioning.png</p>
+                                </div>
+                                <div class="slide-caption">Ranged spread in semicircle behind boss. Melee at max range. Tank at edge.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="2">
+                                    <span class="placeholder-icon">🧟</span>
+                                    <p>Phase 1 - Shambling Horror</p>
+                                    <p class="placeholder-note">Upload: p1-horror.png</p>
+                                </div>
+                                <div class="slide-caption">OT picks up Horror. DPS Horror when no ghouls. Ranged switch to ghouls.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="p1">‹</button>
+                                <span class="slide-counter">1 / 2</span>
+                                <button class="slide-btn next" data-target="p1">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 1</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/necrotic_plague.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Necrotic Plague</h4>
+                                        <span class="spell-type magic">Magic • Disease</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Jumps to nearby ally on dispel/death. 50k damage/tick. Dispel at 5+ stacks or let jump to ghouls.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag magic">Dispel</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/infest.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Infest</h4>
+                                        <span class="spell-type shadow">Shadow • Raid AoE</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">AoE shadow damage + stacking DoT. Must heal affected players to 90%+ HP within 8s or they die.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag heal">Heal Check</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/summon_shambling_horror.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Summon Shambling Horror</h4>
+                                        <span class="spell-type physical">Physical • Add</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Large add spawns. Enrages if not tanked. Enrage = 150% damage. OT required.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag tank">Tank</span>
+                                    <span class="spell-tag add">Add</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/summon_drudge_ghouls.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Summon Drudge Ghouls</h4>
+                                        <span class="spell-type physical">Physical • Adds</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Multiple small adds. Explode on death (Shadow damage). AoE down quickly before they reach raid.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag add">Adds</span>
+                                    <span class="spell-tag aoe">AoE</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 1</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Positioning</h4>
+                                <ul>
+                                    <li>Tank LK at platform edge, facing away</li>
+                                    <li>Ranged/Healers: Spread in semicircle 15-20yd behind</li>
+                                    <li>Melee: Max melee range, spread for ghoul explosions</li>
+                                    <li>Designate "Plague spot" 20yd away for dispels</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Necrotic Plague</h4>
+                                <ul>
+                                    <li>Dispel at 5+ stacks OR let jump to ghouls</li>
+                                    <li>Plagued player runs to designated spot</li>
+                                    <li>Don't dispel early - maximizes jumps to ghouls</li>
+                                    <li>Decurse disease immediately on players</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Infest Management</h4>
+                                <ul>
+                                    <li>Pre-HoT raid before cast</li>
+                                    <li>Heal to 90%+ within 8 seconds</li>
+                                    <li>Use raid CDs (Tranquility, DH, Healing Tide)</li>
+                                    <li>Monitor stacks - 2+ = emergency</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Add Control</h4>
+                                <ul>
+                                    <li>OT: Pick up Horror immediately</li>
+                                    <li>Ranged: Switch to Ghouls on spawn</li>
+                                    <li>AoE Ghouls before they reach raid</li>
+                                    <li>Horror enrages at low HP - save CDs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRANSITION 1 -->
+        <section class="phase-section transition" id="transition-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Transition 1: Remorseless Winter <span class="phase-hp">70%</span></h2>
+                    <div class="phase-duration">~60 seconds</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="t1" data-step="1">
+                                    <span class="placeholder-icon">❄️</span>
+                                    <p>Transition 1 - Remorseless Winter</p>
+                                    <p class="placeholder-note">Upload: t1-winter.png</p>
+                                </div>
+                                <div class="slide-caption">Run OUT of expanding ice circle. Group up for Raging Spirits.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="t1">‹</button>
+                                <span class="slide-counter">1 / 1</span>
+                                <button class="slide-btn next" data-target="t1">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Transition 1</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/remorseless_winter.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Remorseless Winter</h4>
+                                        <span class="spell-type frost">Frost • Ground Effect</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Expanding ice circle from center. 8s to move out. Instant death if caught at max size.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">Movement</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/raging_spirit.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Raging Spirits</h4>
+                                        <span class="spell-type shadow">Shadow • Adds</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">3 spirits spawn (25H). Fixate random players. Must be tanked and killed. Tank gets debuff.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag tank">Tank</span>
+                                    <span class="spell-tag add">Adds</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/ice_sphere.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Ice Spheres</h4>
+                                        <span class="spell-type frost">Frost • Environmental</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Spheres spawn at edges. Touch = knockback + frost damage. Avoid while moving.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Avoid</span>
+                                    <span class="spell-tag frost">Frost</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Transition 1</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Remorseless Winter</h4>
+                                <ul>
+                                    <li>Run OUT immediately when announced</li>
+                                    <li>Group up at platform edge for Spirit spawn</li>
+                                    <li>Don't stand in expanding circle</li>
+                                    <li>Healers: Pre-HoT for spirit damage</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Raging Spirits</h4>
+                                <ul>
+                                    <li>OT picks up all 3 spirits</li>
+                                    <li>DPS: Focus one at a time</li>
+                                    <li>Spirits explode on death - spread</li>
+                                    <li>Tank debuff: Swap if needed</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Ice Spheres</h4>
+                                <ul>
+                                    <li>Watch for spheres at edges</li>
+                                    <li>Don't run through them</li>
+                                    <li>Use path between spheres</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 2 -->
+        <section class="phase-section" id="phase-2">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 2: The Frozen Throne <span class="phase-hp">70% – 40%</span></h2>
+                    <div class="phase-duration">~4-5 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="1">
+                                    <span class="placeholder-icon">👼</span>
+                                    <p>Phase 2 - Val'kyr Positions</p>
+                                    <p class="placeholder-note">Upload: p2-valkyr.png</p>
+                                </div>
+                                <div class="slide-caption">Val'kyr spawn at 3 positions. Ranged DPS assigned per Val'kyr. Defile runner marked.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="2">
+                                    <span class="placeholder-icon">🕳️</span>
+                                    <p>Phase 2 - Defile Placement</p>
+                                    <p class="placeholder-note">Upload: p2-defile.png</p>
+                                </div>
+                                <div class="slide-caption">Defile expands rapidly. Runner moves to edge. Raid stacks opposite side.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="p2">‹</button>
+                                <span class="slide-counter">1 / 2</span>
+                                <button class="slide-btn next" data-target="p2">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 2</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/valkyr_shadowguard.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Val'kyr Shadowguards</h4>
+                                        <span class="spell-type shadow">Shadow • Vehicle</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">3 Val'kyr spawn. Each picks up 1 player, flies to edge. Must DPS to 50% before edge or player dies.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag dps">DPS Check</span>
+                                    <span class="spell-tag vehicle">Vehicle</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/defile.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Defile</h4>
+                                        <span class="spell-type shadow">Shadow • Ground Effect</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Black circle under random player. Expands rapidly (1.5yd/s). Instant death if standing in. Runner must move OUT.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Run Out</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                    <span class="spell-tag shadow">Shadow</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/soul_reaper.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Soul Reaper</h4>
+                                        <span class="spell-type shadow">Shadow • Tank Hit</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">At 35% HP, hits tank for 50k+ shadow damage after 5s. Tank CD required. Healers: Pre-shield.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag tank">Tank CD</span>
+                                    <span class="spell-tag shadow">Shadow</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/infest.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Infest (Continues)</h4>
+                                        <span class="spell-type shadow">Shadow • Raid AoE</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Same as P1. Must heal to 90%+ within 8s. Overlaps with Val'kyr/Defile.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag heal">Heal Check</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 2</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card priority">
+                                <h4>#1 Defile - Top Priority</h4>
+                                <ul>
+                                    <li>Assign 1-2 "Defile Runners" (mobile class)</li>
+                                    <li>Runner moves to edge IMMEDIATELY</li>
+                                    <li>Raid stacks opposite side of Defile</li>
+                                    <li>Never let Defile touch raid</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Val'kyr Shadowguards</h4>
+                                <ul>
+                                    <li>Assign 2-3 DPS per Val'kyr</li>
+                                    <li>Stun/slow Val'kyr (Earthbind, Frost Trap)</li>
+                                    <li>DPS to 50% before edge = player saved</li>
+                                    <li>Call out which Val'kyr has player</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Soul Reaper</h4>
+                                <ul>
+                                    <li>Tank: Major CD at 35% (Shield Wall, etc.)</li>
+                                    <li>Healers: Pre-shield tank (PS, GS, Sac)</li>
+                                    <li>Announce in vent/discord</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Infest + Overlaps</h4>
+                                <ul>
+                                    <li>Healers: Assign Infest healing rotation</li>
+                                    <li>Don't stack for Infest if Defile active</li>
+                                    <li>Use personal CDs during overlaps</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRANSITION 2 -->
+        <section class="phase-section transition" id="transition-2">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Transition 2 <span class="phase-hp">40%</span></h2>
+                    <div class="phase-duration">~60 seconds</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="t2" data-step="1">
+                                    <span class="placeholder-icon">⚡</span>
+                                    <p>Transition 2 - Faster Spirits</p>
+                                    <p class="placeholder-note">Upload: t2-spirits.png</p>
+                                </div>
+                                <div class="slide-caption">Same as T1 but more Raging Spirits. Kill faster.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="t2">‹</button>
+                                <span class="slide-counter">1 / 1</span>
+                                <button class="slide-btn next" data-target="t2">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Transition 2</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Key Differences</h4>
+                                <ul>
+                                    <li>More Raging Spirits (4-5 on 25H)</li>
+                                    <li>Faster spawn rate</li>
+                                    <li>OT needs more CDs</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Preparation for P3</h4>
+                                <ul>
+                                    <li>Save Heroism/Bloodlust for P3</li>
+                                    <li>Raid CDs ready for Vile Spirits</li>
+                                    <li>Healers mana check</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PHASE 3 -->
+        <section class="phase-section" id="phase-3">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 3: The Final Stand <span class="phase-hp">40% – 0%</span></h2>
+                    <div class="phase-duration">~3-4 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p3" data-step="1">
+                                    <span class="placeholder-icon">👻</span>
+                                    <p>Phase 3 - Vile Spirits</p>
+                                    <p class="placeholder-note">Upload: p3-spirits.png</p>
+                                </div>
+                                <div class="slide-caption">Vile Spirits spawn at edges. Kite in circle. Defile + Val'kyr + Spirits overlap.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p3" data-step="2">
+                                    <span class="placeholder-icon">🗡️</span>
+                                    <p>Phase 3 - Harvest Soul</p>
+                                    <p class="placeholder-note">Upload: p3-harvest.png</p>
+                                </div>
+                                <div class="slide-caption">Healer goes to Frostmourne. Must heal NPCs to 100% to return. Tank CDs on Soul Reaper.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="p3">‹</button>
+                                <span class="slide-counter">1 / 2</span>
+                                <button class="slide-btn next" data-target="p3">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 3</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/vile_spirits.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Vile Spirits</h4>
+                                        <span class="spell-type shadow">Shadow • Adds</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Spirits spawn at edges, move toward raid. Explode on contact (50k shadow). Kite in circle. AoE stun/slow.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag kite">Kite</span>
+                                    <span class="spell-tag add">Adds</span>
+                                    <span class="spell-tag shadow">Shadow</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/harvest_soul.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Harvest Soul</h4>
+                                        <span class="spell-type shadow">Shadow • Healer Phase</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Random healer teleported to Frostmourne. Must heal NPCs to 100% in 60s. Returns with buff. Tank takes Soul Reaper.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag healer">Healer</span>
+                                    <span class="spell-tag shadow">Shadow</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/defile.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Defile (Continues)</h4>
+                                        <span class="spell-type shadow">Shadow • Ground Effect</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Same mechanic. Harder with Vile Spirits kiting. Runner must be aware of both.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Run Out</span>
+                                    <span class="spell-tag raid">Raid</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/valkyr_shadowguard.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Val'kyr (Continues)</h4>
+                                        <span class="spell-type shadow">Shadow • Vehicle</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Still spawn. DPS must split between Val'kyr, Spirits, and LK. Priority: Val'kyr > Spirits > LK.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag dps">DPS Check</span>
+                                    <span class="spell-tag vehicle">Vehicle</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 3</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card priority">
+                                <h4>Vile Spirits Kiting</h4>
+                                <ul>
+                                    <li>Assign 2-3 ranged to kite in large circle</li>
+                                    <li>Slow/stun: Earthbind, Frost Trap, Typhoon</li>
+                                    <li>Don't let them reach raid</li>
+                                    <li>AoE when grouped</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Harvest Soul</h4>
+                                <ul>
+                                    <li>Healer goes to Frostmourne</li>
+                                    <li>Heal NPCs to 100% within 60s</li>
+                                    <li>Returns with 100% haste buff</li>
+                                    <li>Tank: CD on Soul Reaper</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Three-Way Overlap</h4>
+                                <ul>
+                                    <li>Defile + Val'kyr + Vile Spirits = chaos</li>
+                                    <li>Runner: Defile first, then Spirits</li>
+                                    <li>DPS: Val'kyr first, then Spirits</li>
+                                    <li>Call out overlaps in voice</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Enrage / Kill</h4>
+                                <ul>
+                                    <li>Heroism/Bloodlust on P3 start</li>
+                                    <li>Burn LK - ignore mechanics when low</li>
+                                    <li>Survive 3 min = enrage</li>
+                                    <li>25H: Shadowmourne quest drops</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK REFERENCE -->
+        <section class="quick-reference">
+            <div class="container">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-card">
+                        <h3>Phase HP Thresholds</h3>
+                        <ul>
+                            <li>P1: 100% → 70%</li>
+                            <li>T1: 70% (Remorseless Winter)</li>
+                            <li>P2: 70% → 40%</li>
+                            <li>T2: 40%</li>
+                            <li>P3: 40% → 0%</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Key Assignments</h3>
+                        <ul>
+                            <li>MT: LK tank, Soul Reaper CDs</li>
+                            <li>OT: Horror, Spirits, Vile Spirits help</li>
+                            <li>Defile Runner: Mobile DPS/Healer</li>
+                            <li>Val'kyr DPS: 2-3 per Val'kyr</li>
+                            <li>Vile Spirit Kiter: 2-3 Ranged</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Raid CD Timeline</h3>
+                        <ul>
+                            <li>P1 Infest: Tranq, DH, HTT</li>
+                            <li>P2 Infest: Personal + Raid CDs</li>
+                            <li>P2 Val'kyr: Stuns/Slows</li>
+                            <li>P3 Start: Heroism/BL</li>
+                            <li>P3 Vile Spirits: Stuns/AoE</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>25H Exclusive</h3>
+                        <ul>
+                            <li>3 Val'kyr (10H: 2)</li>
+                            <li>3 Raging Spirits/T1 (10H: 2)</li>
+                            <li>More Vile Spirits</li>
+                            <li>Soul Reaper harder</li>
+                            <li>Shadowmourne quest</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../../../pages/bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../../../pages/classes/index.html">Class Guides</a></li>
+                    <li><a href="../../../pages/bis/index.html">BiS Lists</a></li>
+                    <li><a href="../../../pages/macros/index.html">Macros</a></li>
+                    <li><a href="../../../pages/weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../../../pages/guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Icecrown Citadel</h4>
+                <ul>
+                    <li><a href="../icecrown-citadel.html">ICC Overview</a></li>
+                    <li><a href="marrowgar.html">Lord Marrowgar</a></li>
+                    <li><a href="deathwhisper.html">Lady Deathwhisper</a></li>
+                    <li><a href="gunship.html">Gunship Battle</a></li>
+                    <li><a href="saurfang.html">Deathbringer Saurfang</a></li>
+                    <li><a href="festergut.html">Festergut</a></li>
+                    <li><a href="rotface.html">Rotface</a></li>
+                    <li><a href="putricide.html">Professor Putricide</a></li>
+                    <li><a href="bpc.html">Blood Prince Council</a></li>
+                    <li><a href="lanathel.html">Blood-Queen Lana'thel</a></li>
+                    <li><a href="valithria.html">Valithria Dreamwalker</a></li>
+                    <li><a href="sindragosa.html">Sindragosa</a></li>
+                    <li><a href="lich-king.html">The Lich King</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+    <script src="../../../js/i18n.js"></script>
+    <script>
+        // Slideshow functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.slideshow-container').forEach(container => {
+                const slides = container.querySelectorAll('.slide');
+                const prevBtn = container.querySelector('.slide-btn.prev');
+                const nextBtn = container.querySelector('.slide-btn.next');
+                const counter = container.querySelector('.slide-counter');
+                let current = 0;
+
+                function updateSlides() {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === current);
+                    });
+                    if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+                }
+
+                prevBtn?.addEventListener('click', () => {
+                    current = (current - 1 + slides.length) % slides.length;
+                    updateSlides();
+                });
+
+                nextBtn?.addEventListener('click', () => {
+                    current = (current + 1) % slides.length;
+                    updateSlides();
+                });
+
+                // Keyboard navigation
+                container.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') {
+                        current = (current - 1 + slides.length) % slides.length;
+                        updateSlides();
+                    } else if (e.key === 'ArrowRight') {
+                        current = (current + 1) % slides.length;
+                        updateSlides();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

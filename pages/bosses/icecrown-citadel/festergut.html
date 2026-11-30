@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Festergut Tactics - Icecrown Citadel Boss 5 for WoW 3.3.5a">
+    <title>Festergut - Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="icon" href="../../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../classes/druid.html">Druid</a></li>
+                        <li><a href="../../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../../classes/mage.html">Mage</a></li>
+                        <li><a href="../../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../../classes/priest.html">Priest</a></li>
+                        <li><a href="../../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../bis/druid.html">Druid</a></li>
+                        <li><a href="../../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../../bis/mage.html">Mage</a></li>
+                        <li><a href="../../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../../bis/priest.html">Priest</a></li>
+                        <li><a href="../../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../icecrown-citadel.html" data-i18n="raids.icecrownCitadel">Icecrown Citadel</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Festergut</span>
+                </nav>
+                <h1>Festergut</h1>
+                <p class="page-subtitle">Icecrown Citadel - Boss 5 | 10/25 Normal & Heroic</p>
+                <div class="boss-meta">
+                    <span class="meta-tag">Gas Spore Inoculation</span>
+                    <span class="meta-tag">Pungent Blight</span>
+                    <span class="meta-tag">Gastric Bloat Tank Swap</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-overview">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3>Encounter Basics</h3>
+                        <ul>
+                            <li><strong>Location:</strong> The Plagueworks, ICC</li>
+                            <li><strong>Phase Count:</strong> Single Phase</li>
+                            <li><strong>Raid Size:</strong> 10/25 (Normal/Heroic)</li>
+                            <li><strong>Enrage:</strong> 5 minutes</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Role Priorities</h3>
+                        <ul>
+                            <li><strong>Tanks:</strong> Swap at 8-9 Gastric Bloat stacks</li>
+                            <li><strong>Healers:</strong> Pre-hot for Pungent Blight, Gas Spore healing</li>
+                            <li><strong>Melee DPS:</strong> Move for Malleable Goo, spread for Vile Gas</li>
+                            <li><strong>Ranged DPS:</strong> Stack for Gas Spores, spread for Vile Gas</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Key Cooldowns</h3>
+                        <ul>
+                            <li><strong>Tank CDs:</strong> Gastric Bloat stacks</li>
+                            <li><strong>Raid CDs:</strong> Pungent Blight (3 inoculates needed)</li>
+                            <li><strong>Personal:</strong> Malleable Goo, Vile Gas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Single Phase <span class="phase-hp">100% – 0%</span></h2>
+                    <div class="phase-duration">~5 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="1">
+                                    <span class="placeholder-icon">🏭</span>
+                                    <p>Festergut - Initial Positioning</p>
+                                    <p class="placeholder-note">Upload: festergut-positioning.png</p>
+                                </div>
+                                <div class="slide-caption">Tank at edge. Ranged/healers in two groups for Gas Spores. Melee at max range.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="2">
+                                    <span class="placeholder-icon">🟢</span>
+                                    <p>Gas Spore - Stack</p>
+                                    <p class="placeholder-note">Upload: festergut-spore-stack.png</p>
+                                </div>
+                                <div class="slide-caption">2-3 players get Gas Spore. Stack with raid to give 3 Inoculated stacks to everyone.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="3">
+                                    <span class="placeholder-icon">☠️</span>
+                                    <p>Pungent Blight</p>
+                                    <p class="placeholder-note">Upload: festergut-pungent.png</p>
+                                </div>
+                                <div class="slide-caption">Massive AoE. Need 3 Inoculated stacks to survive. Pre-hot raid.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="4">
+                                    <span class="placeholder-icon">🤢</span>
+                                    <p>Vile Gas - Spread</p>
+                                    <p class="placeholder-note">Upload: festergut-vile-gas.png</p>
+                                </div>
+                                <div class="slide-caption">Ranged/healers spread out. Melee clumped. Move out of vomit.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="festergut">‹</button>
+                                <span class="slide-counter">1 / 4</span>
+                                <button class="slide-btn next" data-target="festergut">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/gas_spore.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Gas Spore</h4>
+                                        <span class="spell-type nature">Nature • Buff</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">2 players (10) / 3 players (25) get spore. 12s duration. Explodes = Inoculated stack on nearby. Need 3 stacks before Pungent Blight.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag nature">Stack</span>
+                                    <span class="spell-tag heal">Heal</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/pungent_blight.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Pungent Blight</h4>
+                                        <span class="spell-type nature">Nature • Raid AoE</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Massive AoE damage. MUST have 3 Inoculated stacks to survive. Casts every ~30s. Pre-hot raid.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag heal">Heal Check</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/vile_gas.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Vile Gas</h4>
+                                        <span class="spell-type nature">Nature • Vomit</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Vomits on random ranged/healers. Spread out! Vomits on nearby players. High nature damage.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Spread</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/gastric_bloat.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Gastric Bloat</h4>
+                                        <span class="spell-type nature">Nature • Tank Debuff</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Tank stacking debuff. 10% damage increase per stack. Swap at 8-9 stacks. 10N: 1 tank, 25N/H: 2 tanks.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag tank">Tank Swap</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/malleable_goo.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Malleable Goo</h4>
+                                        <span class="spell-type nature">Nature • Targeted</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Targets random player. Green slime projectile. Move out! Roots + damage on impact.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Move</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Gas Spore / Inoculation</h4>
+                                <ul>
+                                    <li>Ranged/healers form 2-3 groups</li>
+                                    <li>Spore targets run TO groups</li>
+                                    <li>Need 3 stacks BEFORE Pungent Blight</li>
+                                    <li>10N: 2 spores, 25N/H: 3 spores</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Pungent Blight Survival</h4>
+                                <ul>
+                                    <li>3 Inoculated stacks = survival</li>
+                                    <li>2 stacks = likely death</li>
+                                    <li>Pre-hot entire raid before cast</li>
+                                    <li>Raid CD (Tranq, DH, HTT) on 2nd/3rd Blight</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Vile Gas Management</h4>
+                                <ul>
+                                    <li>Ranged/healers: SPREAD OUT</li>
+                                    <li>Melee: Stay clumped (not targeted)</li>
+                                    <li>Move out of vomit on ground</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Tank Swap</h4>
+                                <ul>
+                                    <li>Swap at 8-9 Gastric Bloat stacks</li>
+                                    <li>10N: 1 tank (no swap needed)</li>
+                                    <li>25N/H: 2 tanks swap</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Malleable Goo</h4>
+                                <ul>
+                                    <li>Watch for green projectile</li>
+                                    <li>Move sideways immediately</li>
+                                    <li>Don't stand in slime pool</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-reference">
+            <div class="container">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-card">
+                        <h3>Inoculation Stacks</h3>
+                        <ul>
+                            <li>1 stack: 30% damage reduction</li>
+                            <li>2 stacks: 60% damage reduction</li>
+                            <li>3 stacks: 90% damage reduction (SURVIVE)</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Gas Spore Targets</h3>
+                        <ul>
+                            <li>10N: 2 players</li>
+                            <li>25N: 3 players</li>
+                            <li>25H: 3 players</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Timing</h3>
+                        <ul>
+                            <li>Gas Spore: ~30s CD</li>
+                            <li>Pungent Blight: ~33s CD</li>
+                            <li>Vile Gas: ~25s CD</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Heroic Differences</h3>
+                        <ul>
+                            <li>3 Gas Spores (25H)</li>
+                            <li>Higher damage</li>
+                            <li>Faster cast timers</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../../../pages/bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../../../pages/classes/index.html">Class Guides</a></li>
+                    <li><a href="../../../pages/bis/index.html">BiS Lists</a></li>
+                    <li><a href="../../../pages/macros/index.html">Macros</a></li>
+                    <li><a href="../../../pages/weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../../../pages/guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Icecrown Citadel</h4>
+                <ul>
+                    <li><a href="../icecrown-citadel.html">ICC Overview</a></li>
+                    <li><a href="marrowgar.html">Lord Marrowgar</a></li>
+                    <li><a href="deathwhisper.html">Lady Deathwhisper</a></li>
+                    <li><a href="gunship.html">Gunship Battle</a></li>
+                    <li><a href="saurfang.html">Deathbringer Saurfang</a></li>
+                    <li><a href="festergut.html">Festergut</a></li>
+                    <li><a href="rotface.html">Rotface</a></li>
+                    <li><a href="putricide.html">Professor Putricide</a></li>
+                    <li><a href="bpc.html">Blood Prince Council</a></li>
+                    <li><a href="lanathel.html">Blood-Queen Lana'thel</a></li>
+                    <li><a href="valithria.html">Valithria Dreamwalker</a></li>
+                    <li><a href="sindragosa.html">Sindragosa</a></li>
+                    <li><a href="lich-king.html">The Lich King</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+    <script src="../../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.slideshow-container').forEach(container => {
+                const slides = container.querySelectorAll('.slide');
+                const prevBtn = container.querySelector('.slide-btn.prev');
+                const nextBtn = container.querySelector('.slide-btn.next');
+                const counter = container.querySelector('.slide-counter');
+                let current = 0;
+
+                function updateSlides() {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === current);
+                    });
+                    if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+                }
+
+                prevBtn?.addEventListener('click', () => {
+                    current = (current - 1 + slides.length) % slides.length;
+                    updateSlides();
+                });
+
+                nextBtn?.addEventListener('click', () => {
+                    current = (current + 1) % slides.length;
+                    updateSlides();
+                });
+
+                container.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') {
+                        current = (current - 1 + slides.length) % slides.length;
+                        updateSlides();
+                    } else if (e.key === 'ArrowRight') {
+                        current = (current + 1) % slides.length;
+                        updateSlides();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

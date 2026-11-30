@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gunship Battle Tactics - Icecrown Citadel Boss 3 for WoW 3.3.5a">
+    <title>Gunship Battle - Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="icon" href="../../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../classes/druid.html">Druid</a></li>
+                        <li><a href="../../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../../classes/mage.html">Mage</a></li>
+                        <li><a href="../../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../../classes/priest.html">Priest</a></li>
+                        <li><a href="../../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../bis/druid.html">Druid</a></li>
+                        <li><a href="../../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../../bis/mage.html">Mage</a></li>
+                        <li><a href="../../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../../bis/priest.html">Priest</a></li>
+                        <li><a href="../../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../icecrown-citadel.html" data-i18n="raids.icecrownCitadel">Icecrown Citadel</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Gunship Battle</span>
+                </nav>
+                <h1>Gunship Battle</h1>
+                <p class="page-subtitle">Icecrown Citadel - Boss 3 | 10/25 Normal & Heroic</p>
+                <div class="boss-meta">
+                    <span class="meta-tag">Vehicle Fight</span>
+                    <span class="meta-tag">Cannon Management</span>
+                    <span class="meta-tag">Boarding Parties</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-overview">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3>Encounter Basics</h3>
+                        <ul>
+                            <li><strong>Location:</strong> The Lower Spire, ICC</li>
+                            <li><strong>Type:</strong> Vehicle/Event Fight</li>
+                            <li><strong>Raid Size:</strong> 10/25 (Normal/Heroic)</li>
+                            <li><strong>Key NPCs:</strong> Muradin (A) / Saurfang (H)</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Role Assignments</h3>
+                        <ul>
+                            <li><strong>Cannons (2-3):</strong> DPS with good aim</li>
+                            <li><strong>Boarding Defense:</strong> Rest of raid</li>
+                            <li><strong>Priority:</strong> Mages > Sergeants > Marines</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Key Mechanics</h3>
+                        <ul>
+                            <li><strong>Pyrite:</strong> Demolisher passengers load/shoot</li>
+                            <li><strong>Rockets:</strong> Choppers shoot down</li>
+                            <li><strong>Flame Vents:</strong> Interrupt with Siege Engine</li>
+                            <li><strong>Below Zero:</strong> Frost damage on ship</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Gunship Battle <span class="phase-hp">100% – 0%</span></h2>
+                    <div class="phase-duration">~5-7 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning & Roles</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="1">
+                                    <span class="placeholder-icon">🚢</span>
+                                    <p>Gunship - Overview</p>
+                                    <p class="placeholder-note">Upload: gunship-overview.png</p>
+                                </div>
+                                <div class="slide-caption">Two ships facing each other. Cannons on each side. Portal spawns adds.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="2">
+                                    <span class="placeholder-icon">💣</span>
+                                    <p>Cannon Crew (2-3 players)</p>
+                                    <p class="placeholder-note">Upload: gunship-cannons.png</p>
+                                </div>
+                                <div class="slide-caption">Demolishers load pyrite. Siege Engines interrupt vents. Choppers shoot rockets.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="3">
+                                    <span class="placeholder-icon">⚔️</span>
+                                    <p>Boarding Defense</p>
+                                    <p class="placeholder-note">Upload: gunship-boarding.png</p>
+                                </div>
+                                <div class="slide-caption">Rest of raid defends against boarders. Kill Mages > Sergeants > Marines.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="gunship">‹</button>
+                                <span class="slide-counter">1 / 3</span>
+                                <button class="slide-btn next" data-target="gunship">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Mechanics</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/flame_vents.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Flame Vents</h4>
+                                        <span class="spell-type fire">Fire • Vehicle</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Boss casts on player ship. Siege Engine must interrupt with Electro Net. High fire damage if missed.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag interrupt">Interrupt</span>
+                                    <span class="spell-tag fire">Fire</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/rocket_artillery.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Rocket Artillery</h4>
+                                        <span class="spell-type fire">Fire • Ground</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Fire patches on deck. Move out immediately. High fire damage per tick.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Move</span>
+                                    <span class="spell-tag fire">Fire</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/below_zero.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Below Zero</h4>
+                                        <span class="spell-type frost">Frost • Aura</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Periodic frost damage to all players on ship. Increases over time. Healers keep raid topped.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag frost">Frost</span>
+                                    <span class="spell-tag heal">Heal Check</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/battle_mage.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Battle Mages</h4>
+                                        <span class="spell-type magic">Magic • Add</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Portal in. Freeze cannons with Blizzard. KILL FIRST. High priority.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag priority">Kill First</span>
+                                    <span class="spell-tag add">Add</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Cannon Crew (2-3 Players)</h4>
+                                <ul>
+                                    <li>Demolishers: Load pyrite, fire at enemy ship</li>
+                                    <li>Siege Engines: Interrupt Flame Vents, shield</li>
+                                    <li>Choppers: Shoot down rockets, rescue parachuters</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Boarding Party Priority</h4>
+                                <ul>
+                                    <li>1. Battle Mages - Freeze cannons, KILL FIRST</li>
+                                    <li>2. Sergeants - Buff adds, kill second</li>
+                                    <li>3. Marines - Basic melee, kill last</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Rocket Management</h4>
+                                <ul>
+                                    <li>Choppers shoot down incoming rockets</li>
+                                    <li>Rockets hit = massive damage</li>
+                                    <li>Assign 1-2 chopper pilots</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Muradin / Saurfang</h4>
+                                <ul>
+                                    <li>Keep faction leader alive</li>
+                                    <li>Don't let them die</li>
+                                    <li>Healers watch their HP</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-reference">
+            <div class="container">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-card">
+                        <h3>Vehicle Assignments (10)</h3>
+                        <ul>
+                            <li>2 Cannons: 1 player each</li>
+                            <li>1 Chopper: 1 player</li>
+                            <li>7 Defense: Kill adds</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Vehicle Assignments (25)</h3>
+                        <ul>
+                            <li>2 Cannons: 1-2 players each</li>
+                            <li>2 Choppers: 1-2 players each</li>
+                            <li>17-20 Defense: Kill adds</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Add Priority</h3>
+                        <ul>
+                            <li>1. Battle Mages (Freeze cannons)</li>
+                            <li>2. Sergeants (Buff adds)</li>
+                            <li>3. Marines (Basic)</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Heroic Differences</h3>
+                        <ul>
+                            <li>More adds, faster spawns</li>
+                            <li>More rockets</li>
+                            <li>Faster Flame Vents</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../../../pages/bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../../../pages/classes/index.html">Class Guides</a></li>
+                    <li><a href="../../../pages/bis/index.html">BiS Lists</a></li>
+                    <li><a href="../../../pages/macros/index.html">Macros</a></li>
+                    <li><a href="../../../pages/weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../../../pages/guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Icecrown Citadel</h4>
+                <ul>
+                    <li><a href="../icecrown-citadel.html">ICC Overview</a></li>
+                    <li><a href="marrowgar.html">Lord Marrowgar</a></li>
+                    <li><a href="deathwhisper.html">Lady Deathwhisper</a></li>
+                    <li><a href="gunship.html">Gunship Battle</a></li>
+                    <li><a href="saurfang.html">Deathbringer Saurfang</a></li>
+                    <li><a href="festergut.html">Festergut</a></li>
+                    <li><a href="rotface.html">Rotface</a></li>
+                    <li><a href="putricide.html">Professor Putricide</a></li>
+                    <li><a href="bpc.html">Blood Prince Council</a></li>
+                    <li><a href="lanathel.html">Blood-Queen Lana'thel</a></li>
+                    <li><a href="valithria.html">Valithria Dreamwalker</a></li>
+                    <li><a href="sindragosa.html">Sindragosa</a></li>
+                    <li><a href="lich-king.html">The Lich King</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+    <script src="../../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.slideshow-container').forEach(container => {
+                const slides = container.querySelectorAll('.slide');
+                const prevBtn = container.querySelector('.slide-btn.prev');
+                const nextBtn = container.querySelector('.slide-btn.next');
+                const counter = container.querySelector('.slide-counter');
+                let current = 0;
+
+                function updateSlides() {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === current);
+                    });
+                    if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+                }
+
+                prevBtn?.addEventListener('click', () => {
+                    current = (current - 1 + slides.length) % slides.length;
+                    updateSlides();
+                });
+
+                nextBtn?.addEventListener('click', () => {
+                    current = (current + 1) % slides.length;
+                    updateSlides();
+                });
+
+                container.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') {
+                        current = (current - 1 + slides.length) % slides.length;
+                        updateSlides();
+                    } else if (e.key === 'ArrowRight') {
+                        current = (current + 1) % slides.length;
+                        updateSlides();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Warlock Class Guide for WoW 3.3.5a - Affliction, Demonology, Destruction specs, rotations, talents, and gear">
+    <title>Warlock Guide - WoW 3.3.5a Class Guides</title>
+    <link rel="stylesheet" href="../../css/main.css">
+    <link rel="icon" href="../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../bosses/index.html" class="nav-link">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="index.html" class="nav-link active">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="deathknight.html">Death Knight</a></li>
+                        <li><a href="druid.html">Druid</a></li>
+                        <li><a href="hunter.html">Hunter</a></li>
+                        <li><a href="mage.html">Mage</a></li>
+                        <li><a href="paladin.html">Paladin</a></li>
+                        <li><a href="priest.html">Priest</a></li>
+                        <li><a href="rogue.html">Rogue</a></li>
+                        <li><a href="shaman.html">Shaman</a></li>
+                        <li><a href="warlock.html">Warlock</a></li>
+                        <li><a href="warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../bis/druid.html">Druid</a></li>
+                        <li><a href="../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../bis/mage.html">Mage</a></li>
+                        <li><a href="../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../bis/priest.html">Priest</a></li>
+                        <li><a href="../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../index.html">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="index.html">Class Guides</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Warlock</span>
+                </nav>
+                <h1>Warlock</h1>
+                <p class="page-subtitle">Masters of shadow and fire - Affliction, Demonology, Destruction</p>
+            </div>
+        </section>
+
+        <section class="class-overview">
+            <div class="container">
+                <div class="spec-tabs">
+                    <button class="spec-tab active" data-spec="aff">Affliction</button>
+                    <button class="spec-tab" data-spec="demo">Demonology</button>
+                    <button class="spec-tab" data-spec="destro">Destruction</button>
+                    <button class="spec-tab" data-spec="general">General</button>
+                </div>
+
+                <div class="spec-content">
+                    <!-- Affliction -->
+                    <div class="spec-panel active" id="spec-aff">
+                        <h2>Affliction Warlock</h2>
+                        <p class="spec-desc">DoT spec. UA, Corruption, Haunt, Drain Soul, Shadow Bolt. Pandemic window management.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>56/0/15
+Key: Unstable Affliction, Corruption, Haunt, Drain Soul, Shadow Embrace, Pandemic</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Haunt (on CD)</li>
+                            <li>Unstable Affliction (pandemic window)</li>
+                            <li>Corruption (pandemic window)</li>
+                            <li>Curse of Agony / Elements</li>
+                            <li>Drain Soul (<25%, execute)</li>
+                            <li>Shadow Bolt (filler)</li>
+                            <li>Shadowfiend (CD)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Haste</li>
+                            <li>Crit</li>
+                            <li>Spirit</li>
+                        </ol>
+                    </div>
+
+                    <!-- Demonology -->
+                    <div class="spec-panel" id="spec-demo">
+                        <h2>Demonology Warlock</h2>
+                        <p class="spec-desc">Pet/demon spec. Metamorphosis, Hand of Gul'dan, Immolation Aura, Felguard. Demonic Fury resource.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>0/56/15
+Key: Metamorphosis, Hand of Gul'dan, Immolation Aura, Felguard, Demonic Pact, Soul Link</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Corruption (maintain)</li>
+                            <li>Hand of Gul'dan (on CD)</li>
+                            <li>Immolation Aura (in Meta)</li>
+                            <li>Shadow Bolt / Incinerate (filler)</li>
+                            <li>Metamorphosis (on CD)</li>
+                            <li>Summon Felguard (pet)</li>
+                            <li>Demonic Empowerment (pet)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                            <li>Spirit</li>
+                        </ol>
+                    </div>
+
+                    <!-- Destruction -->
+                    <div class="spec-panel" id="spec-destro">
+                        <h2>Destruction Warlock</h2>
+                        <p class="spec-desc">Burst/fire spec. Chaos Bolt, Conflagrate, Immolate, Backdraft, Burning Embers (3.3.5). Rain of Fire.</p>
+
+                        <h3>Talent Build (3.3.5a)</h3>
+                        <pre><code>5/0/66 or 10/0/61
+Key: Chaos Bolt, Conflagrate, Immolate, Backdraft, Shadowburn, Soul Fire, Decimation</code></pre>
+
+                        <h3>Rotation / Priority</h3>
+                        <ol>
+                            <li>Immolate (maintain)</li>
+                            <li>Conflagrate (on CD)</li>
+                            <li>Chaos Bolt (on CD)</li>
+                            <li>Incinerate (filler)</li>
+                            <li>Backdraft (3 stacks → instant)</li>
+                            <li>Soul Fire (Decimation)</li>
+                            <li>Rain of Fire (AoE)</li>
+                        </ol>
+
+                        <h3>Stat Priority</h3>
+                        <ol>
+                            <li>Hit (17% / 446)</li>
+                            <li>Spell Power</li>
+                            <li>Crit</li>
+                            <li>Haste</li>
+                            <li>Spirit</li>
+                        </ol>
+                    </div>
+
+                    <!-- General -->
+                    <div class="spec-panel" id="spec-general">
+                        <h2>General Warlock Info</h2>
+
+                        <h3>Races</h3>
+                        <ul>
+                            <li><strong>Alliance:</strong> Human (Spirit), Gnome (Int), Dwarf (Stoneform)</li>
+                            <li><strong>Horde:</strong> Orc (Blood Fury), Undead (WotF), Blood Elf (Arcane Torrent), Troll (Berserking), Goblin (3.3.5: N/A)</li>
+                        </ul>
+
+                        <h3>Professions</h3>
+                        <ul>
+                            <li><strong>Tailoring:</strong> Lightweave Embroidery</li>
+                            <li><strong>Jewelcrafting:</strong> 3x Dragon's Eye</li>
+                            <li><strong>Engineering:</strong> Glove enchant, Hyperspeed Accelerators</li>
+                            <li><strong>Enchanting:</strong> Ring enchants</li>
+                        </ul>
+
+                        <h3>Key Utility</h3>
+                        <ul>
+                            <li><strong>Healthstone:</strong> Heal (2 min)</li>
+                            <li><strong>Soulstone:</strong> Battle rez (15 min)</li>
+                            <li><strong>Summoning Portal:</strong> Group summon (5 min)</li>
+                            <li><strong>Ritual of Summoning:</strong> 2+ players</li>
+                            <li><strong>Fear:</strong> CC (30 sec)</li>
+                            <li><strong>Banish:</strong> Demon/Elemental CC</li>
+                            <li><strong>Enslave Demon:</strong> Pet control</li>
+                            <li><strong>Demonic Circle:</strong> Teleport (30 sec)</li>
+                            <li><strong>Curse of Elements/Tongues/Weakness:</strong> Debuffs</li>
+                        </ul>
+
+                        <h3>Pets</h3>
+                        <ul>
+                            <li><strong>Imp:</strong> Dispel, Blood Pact</li>
+                            <li><strong>Voidwalker:</strong> Tank</li>
+                            <li><strong>Succubus:</strong> Seduction, Lesser Invisibility</li>
+                            <li><strong>Felhunter:</strong> Spell Lock, Devour Magic</li>
+                            <li><strong>Felguard:</strong> Demo only, Axe Toss, Intercept</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="index.html">Class Guides</a></li>
+                    <li><a href="../bis/index.html">BiS Lists</a></li>
+                    <li><a href="../macros/index.html">Macros</a></li>
+                    <li><a href="../weakauras/index.html">WeakAuras</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Raids</h4>
+                <ul>
+                    <li><a href="../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                    <li><a href="../bosses/ulduar.html">Ulduar</a></li>
+                    <li><a href="../bosses/toc.html">Trial of the Crusader</a></li>
+                    <li><a href="../bosses/naxxramas.html">Naxxramas</a></li>
+                    <li><a href="../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabs = document.querySelectorAll('.spec-tab');
+            const panels = document.querySelectorAll('.spec-panel');
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    tabs.forEach(t => t.classList.remove('active'));
+                    panels.forEach(p => p.classList.remove('active'));
+                    this.classList.add('active');
+                    document.getElementById('spec-' + this.dataset.spec).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

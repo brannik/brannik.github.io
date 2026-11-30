@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professor Putricide Tactics - Icecrown Citadel Boss 7 for WoW 3.3.5a">
+    <title>Professor Putricide - Icecrown Citadel - WoW 3.3.5a Boss Tactics</title>
+    <link rel="stylesheet" href="../../../css/main.css">
+    <link rel="icon" href="../../../assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="../../../index.html" class="logo">
+                    <span class="logo-icon">⚔</span>
+                    <span class="logo-text">WoW 3.3.5a Guides</span>
+                </a>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li class="nav-item has-dropdown">
+                    <a href="../../bosses/index.html" class="nav-link active">Boss Tactics</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bosses/icecrown-citadel.html">Icecrown Citadel</a></li>
+                        <li><a href="../../bosses/ulduar.html">Ulduar</a></li>
+                        <li><a href="../../bosses/toc.html">Trial of the Crusader</a></li>
+                        <li><a href="../../bosses/naxxramas.html">Naxxramas</a></li>
+                        <li><a href="../../bosses/os.html">Obsidian Sanctum</a></li>
+                        <li><a href="../../bosses/eoe.html">Eye of Eternity</a></li>
+                        <li><a href="../../bosses/voa.html">Vault of Archavon</a></li>
+                        <li><a href="../../bosses/onyxia.html">Onyxia's Lair</a></li>
+                        <li><a href="../../bosses/ruby-sanctum.html">Ruby Sanctum</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../classes/index.html" class="nav-link">Class Guides</a>
+                    <ul class="dropdown">
+                        <li><a href="../../classes/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../classes/druid.html">Druid</a></li>
+                        <li><a href="../../classes/hunter.html">Hunter</a></li>
+                        <li><a href="../../classes/mage.html">Mage</a></li>
+                        <li><a href="../../classes/paladin.html">Paladin</a></li>
+                        <li><a href="../../classes/priest.html">Priest</a></li>
+                        <li><a href="../../classes/rogue.html">Rogue</a></li>
+                        <li><a href="../../classes/shaman.html">Shaman</a></li>
+                        <li><a href="../../classes/warlock.html">Warlock</a></li>
+                        <li><a href="../../classes/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="../../bis/index.html" class="nav-link">BiS Lists</a>
+                    <ul class="dropdown">
+                        <li><a href="../../bis/deathknight.html">Death Knight</a></li>
+                        <li><a href="../../bis/druid.html">Druid</a></li>
+                        <li><a href="../../bis/hunter.html">Hunter</a></li>
+                        <li><a href="../../bis/mage.html">Mage</a></li>
+                        <li><a href="../../bis/paladin.html">Paladin</a></li>
+                        <li><a href="../../bis/priest.html">Priest</a></li>
+                        <li><a href="../../bis/rogue.html">Rogue</a></li>
+                        <li><a href="../../bis/shaman.html">Shaman</a></li>
+                        <li><a href="../../bis/warlock.html">Warlock</a></li>
+                        <li><a href="../../bis/warrior.html">Warrior</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="../../macros/index.html" class="nav-link">Macros</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../weakauras/index.html" class="nav-link">WeakAuras</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../../guild/roster.html" class="nav-link">Guild Roster</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="site-main">
+        <section class="page-hero">
+            <div class="container">
+                <nav class="breadcrumb" aria-label="Breadcrumb">
+                    <a href="../../../index.html" data-i18n="nav.home">Home</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../../bosses/index.html" data-i18n="nav.bossTactics">Boss Tactics</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <a href="../icecrown-citadel.html" data-i18n="raids.icecrownCitadel">Icecrown Citadel</a>
+                    <span class="breadcrumb-sep">/</span>
+                    <span class="breadcrumb-current">Professor Putricide</span>
+                </nav>
+                <h1>Professor Putricide</h1>
+                <p class="page-subtitle">Icecrown Citadel - Boss 7 | 10/25 Normal & Heroic</p>
+                <div class="boss-meta">
+                    <span class="meta-tag">Three Phases</span>
+                    <span class="meta-tag">Ooze Adds</span>
+                    <span class="meta-tag">Unbound Plague</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="boss-overview">
+            <div class="container">
+                <div class="overview-grid">
+                    <div class="overview-card">
+                        <h3>Encounter Basics</h3>
+                        <ul>
+                            <li><strong>Location:</strong> The Plagueworks, ICC</li>
+                            <li><strong>Phase Count:</strong> 3 Phases</li>
+                            <li><strong>Raid Size:</strong> 10/25 (Normal/Heroic)</li>
+                            <li><strong>Enrage:</strong> 10 minutes</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Role Priorities</h3>
+                        <ul>
+                            <li><strong>Tanks:</strong> Putricide, Ooze adds, Plague passing</li>
+                            <li><strong>Healers:</strong> Malleable Goo, Choking Gas, Plague</li>
+                            <li><strong>Melee DPS:</strong> Avoid Goo/Gas, DPS adds</li>
+                            <li><strong>Ranged DPS:</strong> DPS adds, pass Plague</li>
+                        </ul>
+                    </div>
+                    <div class="overview-card">
+                        <h3>Key Cooldowns</h3>
+                        <ul>
+                            <li><strong>Tank CDs:</strong> P3 burn, Plague</li>
+                            <li><strong>Raid CDs:</strong> P2 Ooze explosions</li>
+                            <li><strong>Personal:</strong> Malleable Goo, Choking Gas, Plague</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-1">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 1: Professor Putricide <span class="phase-hp">100% – 80%</span></h2>
+                    <div class="phase-duration">~2-3 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="1">
+                                    <span class="placeholder-icon">🧪</span>
+                                    <p>Phase 1 - Putricide Positioning</p>
+                                    <p class="placeholder-note">Upload: putricide-p1-positioning.png</p>
+                                </div>
+                                <div class="slide-caption">Tank Putricide at edge. Raid spread for Malleable Goo. Avoid Choking Gas clouds.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="2">
+                                    <span class="placeholder-icon">🟢</span>
+                                    <p>Malleable Goo</p>
+                                    <p class="placeholder-note">Upload: putricide-goo.png</p>
+                                </div>
+                                <div class="slide-caption">Green slime targets random player. MOVE out. Leaves slowing pool.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p1" data-step="3">
+                                    <span class="placeholder-icon">☁️</span>
+                                    <p>Choking Gas</p>
+                                    <p class="placeholder-note">Upload: putricide-gas.png</p>
+                                </div>
+                                <div class="slide-caption">Orange gas clouds from oozes. Stuns on contact. Avoid!</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="putricide">‹</button>
+                                <span class="slide-counter">1 / 3</span>
+                                <button class="slide-btn next" data-target="putricide">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 1</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/malleable_goo.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Malleable Goo</h4>
+                                        <span class="spell-type nature">Nature • Targeted</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Green slime targets random player. Projectile + pool on ground. Roots + damage. MOVE out.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Move</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/choking_gas.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Choking Gas Bomb</h4>
+                                        <span class="spell-type nature">Nature • Cloud</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Orange gas clouds from oozes. 3s stun if touched. Don't stand in gas clouds.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag cc">Stun</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/tear_gas.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Tear Gas</h4>
+                                        <span class="spell-type nature">Nature • Stun</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Stuns all players for 4s. Used at phase transitions. Pre-hot raid.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag cc">Stun</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/unbound_plague.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Unbound Plague</h4>
+                                        <span class="spell-type shadow">Shadow • Disease</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Jumps between players. 15s duration. Pass to next player at 2-3s remaining. Don't let it expire on you.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Pass</span>
+                                    <span class="spell-tag shadow">Disease</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 1</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card">
+                                <h4>Positioning</h4>
+                                <ul>
+                                    <li>Tank Putricide at platform edge</li>
+                                    <li>Raid spread 8-10yd apart (Malleable Goo)</li>
+                                    <li>Avoid Choking Gas clouds</li>
+                                    <li>Melee at max range</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card priority">
+                                <h4>Malleable Goo</h4>
+                                <ul>
+                                    <li>Watch for green projectile</li>
+                                    <li>Move IMMEDIATELY when targeted</li>
+                                    <li>Don't stand in slime pool</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Unbound Plague</h4>
+                                <ul>
+                                    <li>Pass at 2-3 seconds remaining</li>
+                                    <li>Designate pass order</li>
+                                    <li>Run to next player</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Choking Gas</h4>
+                                <ul>
+                                    <li>Avoid orange gas clouds</li>
+                                    <li>Don't stand in clouds</li>
+                                    <li>3s stun = death if in Gas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-2">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 2: Ooze Adds <span class="phase-hp">80% – 35%</span></h2>
+                    <div class="phase-duration">~3-4 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="1">
+                                    <span class="placeholder-icon">🟢</span>
+                                    <p>Phase 2 - Gas Cloud (Green)</p>
+                                    <p class="placeholder-note">Upload: putricide-gas-cloud.png</p>
+                                </div>
+                                <div class="slide-caption">Kill Volatile Gas Cloud first. Kite away from raid. Don't stand in gas.</div>
+                            </div>
+                            <div class="slide">
+                                <div class="slide-image-placeholder" data-phase="p2" data-step="2">
+                                    <span class="placeholder-icon">🟠</span>
+                                    <p>Phase 2 - Volatile Ooze (Orange)</p>
+                                    <p class="placeholder-note">Upload: putricide-oozes.png</p>
+                                </div>
+                                <div class="slide-caption">Kite Volatile Ooze. Explodes on death. Run away when it pulses.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="putricide2">‹</button>
+                                <span class="slide-counter">1 / 2</span>
+                                <button class="slide-btn next" data-target="putricide2">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 2</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/volatile_gas_cloud.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Volatile Gas Cloud</h4>
+                                        <span class="spell-type nature">Nature • Cloud</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Green gas cloud. Damages anyone inside. Must be killed. Explodes on death (small AoE).</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag priority">Kill First</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/volatile_ooze.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Volatile Ooze</h4>
+                                        <span class="spell-type nature">Nature • Add</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Orange ooze. Kite it! Explodes on death (massive AoE). Run away when pulsing.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag kite">Kite</span>
+                                    <span class="spell-tag add">Add</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/malleable_goo.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Malleable Goo (Continues)</h4>
+                                        <span class="spell-type nature">Nature • Targeted</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Same as P1. More frequent. Spread out!</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag movement">Move</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/choking_gas.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>Choking Gas (Continues)</h4>
+                                        <span class="spell-type nature">Nature • Cloud</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Same as P1. More clouds from oozes. Avoid!</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag cc">Stun</span>
+                                    <span class="spell-tag nature">Nature</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 2</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card priority">
+                                <h4>Kill Order: Gas Cloud > Ooze</h4>
+                                <ul>
+                                    <li>Gas Cloud heals oozes - KILL FIRST</li>
+                                    <li>All DPS on Gas Cloud until dead</li>
+                                    <li>Then switch to Volatile Ooze</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Volatile Ooze Kiting</h4>
+                                <ul>
+                                    <li>Assign dedicated kiter (mobile ranged)</li>
+                                    <li>Kite around room edge</li>
+                                    <li>Run away when pulsing (explosion)</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Unbound Plague</h4>
+                                <ul>
+                                    <li>Still active - pass normally</li>
+                                    <li>Don't pass to kiter</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Positioning</h4>
+                                <ul>
+                                    <li>Raid spread for Goo</li>
+                                    <li>Avoid Gas Cloud area</li>
+                                    <li>Don't stand in Choking Gas</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="phase-section" id="phase-3">
+            <div class="container">
+                <header class="phase-header">
+                    <h2>Phase 3: Burn Phase <span class="phase-hp">35% – 0%</span></h2>
+                    <div class="phase-duration">~2-3 minutes</div>
+                </header>
+
+                <div class="phase-content">
+                    <div class="phase-slideshow">
+                        <h3>Player Positioning</h3>
+                        <div class="slideshow-container">
+                            <div class="slide active">
+                                <div class="slide-image-placeholder" data-phase="p3" data-step="1">
+                                    <span class="placeholder-icon">🔥</span>
+                                    <p>Phase 3 - All Together</p>
+                                    <p class="placeholder-note">Upload: putricide-p3-burn.png</p>
+                                </div>
+                                <div class="slide-caption">Both adds + Putricide active. Heroism. Burn boss. Avoid everything.</div>
+                            </div>
+                            <div class="slideshow-nav">
+                                <button class="slide-btn prev" data-target="putricide3">‹</button>
+                                <span class="slide-counter">1 / 1</span>
+                                <button class="slide-btn next" data-target="putricide3">›</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase-spells">
+                        <h3>Key Spells - Phase 3</h3>
+                        <div class="spell-grid">
+                            <article class="spell-card">
+                                <div class="spell-header">
+                                    <div class="spell-icon" style="background-image: url('assets/spells/all_mechanics.jpg')"></div>
+                                    <div class="spell-info">
+                                        <h4>All Mechanics Combined</h4>
+                                        <span class="spell-type raid">Raid • All</span>
+                                    </div>
+                                </div>
+                                <p class="spell-desc">Gas Cloud + Ooze + Putricide + Malleable Goo + Choking Gas + Unbound Plague. ALL AT ONCE.</p>
+                                <div class="spell-tags">
+                                    <span class="spell-tag raid">Everything</span>
+                                    <span class="spell-tag priority">Burn</span>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="phase-tactics">
+                        <h3>Tactics - Phase 3</h3>
+                        <div class="tactic-grid">
+                            <div class="tactic-card priority">
+                                <h4>HEROISM / BLOODLUST NOW</h4>
+                                <ul>
+                                    <li>Pop all cooldowns</li>
+                                    <li>Burn Putricide</li>
+                                    <li>Ignore adds (tank/CC)</li>
+                                    <li>Survive mechanics</li>
+                                </ul>
+                            </div>
+                            <div class="tactic-card">
+                                <h4>Survival Priority</h4>
+                                <ul>
+                                    <li>1. Don't die to Goo/Gas/Plague</li>
+                                    <li>2. DPS boss</li>
+                                    <li>3. Adds die to cleave/aoe</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-reference">
+            <div class="container">
+                <h2>Quick Reference</h2>
+                <div class="ref-grid">
+                    <div class="ref-card">
+                        <h3>Phase Transitions</h3>
+                        <ul>
+                            <li>P1 → P2: 80% (Tear Gas)</li>
+                            <li>P2 → P3: 35% (Tear Gas)</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Kill Order P2</h3>
+                        <ul>
+                            <li>1. Gas Cloud (heals)</li>
+                            <li>2. Volatile Ooze</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Plague Management</h3>
+                        <ul>
+                            <li>Pass at 2-3s remaining</li>
+                            <li>Designated pass order</li>
+                            <li>Don't pass to kiter</li>
+                        </ul>
+                    </div>
+                    <div class="ref-card">
+                        <h3>Heroic Differences</h3>
+                        <ul>
+                            <li>Faster Goo/Gas</li>
+                            <li>More Plague damage</li>
+                            <li>Oozes hit harder</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WoW 3.3.5a Guides</h4>
+                <p>Community-driven resources for Wrath of the Lich King Classic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="../../../pages/bosses/index.html">Boss Tactics</a></li>
+                    <li><a href="../../../pages/classes/index.html">Class Guides</a></li>
+                    <li><a href="../../../pages/bis/index.html">BiS Lists</a></li>
+                    <li><a href="../../../pages/macros/index.html">Macros</a></li>
+                    <li><a href="../../../pages/weakauras/index.html">WeakAuras</a></li>
+                    <li><a href="../../../pages/guild/roster.html">Guild Roster</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Icecrown Citadel</h4>
+                <ul>
+                    <li><a href="../icecrown-citadel.html">ICC Overview</a></li>
+                    <li><a href="marrowgar.html">Lord Marrowgar</a></li>
+                    <li><a href="deathwhisper.html">Lady Deathwhisper</a></li>
+                    <li><a href="gunship.html">Gunship Battle</a></li>
+                    <li><a href="saurfang.html">Deathbringer Saurfang</a></li>
+                    <li><a href="festergut.html">Festergut</a></li>
+                    <li><a href="rotface.html">Rotface</a></li>
+                    <li><a href="putricide.html">Professor Putricide</a></li>
+                    <li><a href="bpc.html">Blood Prince Council</a></li>
+                    <li><a href="lanathel.html">Blood-Queen Lana'thel</a></li>
+                    <li><a href="valithria.html">Valithria Dreamwalker</a></li>
+                    <li><a href="sindragosa.html">Sindragosa</a></li>
+                    <li><a href="lich-king.html">The Lich King</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Wowhead (3.3.5a)</a></li>
+                    <li><a href="#">WotLK Classic DB</a></li>
+                    <li><a href="#">SimulationCraft</a></li>
+                    <li><a href="#">WeakAuras Website</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 WoW 3.3.5a Guides. Not affiliated with Blizzard Entertainment.</p>
+            <p>World of Warcraft® and Blizzard Entertainment® are trademarks of Blizzard Entertainment, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="../../../js/main.js"></script>
+    <script src="../../../js/i18n.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.slideshow-container').forEach(container => {
+                const slides = container.querySelectorAll('.slide');
+                const prevBtn = container.querySelector('.slide-btn.prev');
+                const nextBtn = container.querySelector('.slide-btn.next');
+                const counter = container.querySelector('.slide-counter');
+                let current = 0;
+
+                function updateSlides() {
+                    slides.forEach((slide, i) => {
+                        slide.classList.toggle('active', i === current);
+                    });
+                    if (counter) counter.textContent = (current + 1) + ' / ' + slides.length;
+                }
+
+                prevBtn?.addEventListener('click', () => {
+                    current = (current - 1 + slides.length) % slides.length;
+                    updateSlides();
+                });
+
+                nextBtn?.addEventListener('click', () => {
+                    current = (current + 1) % slides.length;
+                    updateSlides();
+                });
+
+                container.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowLeft') {
+                        current = (current - 1 + slides.length) % slides.length;
+                        updateSlides();
+                    } else if (e.key === 'ArrowRight') {
+                        current = (current + 1) % slides.length;
+                        updateSlides();
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
