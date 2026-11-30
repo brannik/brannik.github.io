@@ -1,0 +1,10 @@
+## Interface: 30300
+## Title: Daltanious' Beacon of Light Timer
+## Author: Daltanious of Kul Tiras
+## Version: 1.581
+## Notes: A Beacon of Light duration timer
+## SavedVariablesPerCharacter: BOLTsv
+BOLT.lua
+BOLTUI.lua
+BOLTLNG.lua
+
