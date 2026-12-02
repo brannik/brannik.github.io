@@ -89,5 +89,27 @@
     "alts": [
       { "name": "Guldanpri", "class": "PRIEST", "level": 80, "rank": "Member", "publicNote": "Shadow DPS", "officerNote": "Main: Guldanlock" }
     ]
+  },
+  {
+    "name": "Velenheal",
+    "class": "PRIEST",
+    "level": 80,
+    "rank": "Raider",
+    "publicNote": "Holy/Discipline Healer",
+    "officerNote": "Backup Healer",
+    "isMain": true,
+    "alts": []
+  },
+  {
+    "name": "Grommashw",
+    "class": "WARRIOR",
+    "level": 80,
+    "rank": "Officer",
+    "publicNote": "Arms/Fury DPS",
+    "officerNote": "Melee Lead",
+    "isMain": true,
+    "alts": [
+      { "name": "Grommashdk", "class": "DEATHKNIGHT", "level": 80, "rank": "Member", "publicNote": "Frost DPS", "officerNote": "Main: Grommashw" }
+    ]
   }
 ]

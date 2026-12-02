@@ -221,5 +221,16 @@
     <script src="../../js/main.js"></script>
     <script src="../../js/i18n.js"></script>
     <script src="../../js/roster.js"></script>
+    <script>
+        // Ensure GuildRoster is initialized after I18n
+        document.addEventListener('DOMContentLoaded', function() {
+            // I18n should already be initialized by i18n.js
+            if (typeof I18n !== 'undefined' && I18n.currentLang) {
+                if (!window.guildRoster) {
+                    window.guildRoster = new GuildRoster();
+                }
+            }
+        });
+    </script>
 </body>
 </html>
