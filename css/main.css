@@ -3559,6 +3559,219 @@ h1, h2, h3, h4, h5, h6 {
     50% { opacity: 0.7; }
 }
 
+/* ==========================================================================
+   Class Icon Styles
+   ========================================================================== */
+.class-icon {
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    vertical-align: middle;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.class-icon-small {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    vertical-align: middle;
+    border: 1px solid var(--border-color);
+    margin-right: 6px;
+}
+
+.class-icon-large {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    border: 3px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.class-icon-large:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+    transition: all var(--transition-fast);
+}
+
+/* Class-specific icon backgrounds */
+.class-icon.deathknight { background-image: url('../../assets/wow_icons/static/icons/class_deathknight.jpg'); }
+.class-icon.druid { background-image: url('../../assets/wow_icons/static/icons/class_druid.jpg'); }
+.class-icon.hunter { background-image: url('../../assets/wow_icons/static/icons/class_hunter.jpg'); }
+.class-icon.mage { background-image: url('../../assets/wow_icons/static/icons/class_mage.jpg'); }
+.class-icon.paladin { background-image: url('../../assets/wow_icons/static/icons/class_paladin.jpg'); }
+.class-icon.priest { background-image: url('../../assets/wow_icons/static/icons/class_priest.jpg'); }
+.class-icon.rogue { background-image: url('../../assets/wow_icons/static/icons/class_rogue.jpg'); }
+.class-icon.shaman { background-image: url('../../assets/wow_icons/static/icons/class_shaman.jpg'); }
+.class-icon.warlock { background-image: url('../../assets/wow_icons/static/icons/class_warlock.jpg'); }
+.class-icon.warrior { background-image: url('../../assets/wow_icons/static/icons/class_warrior.jpg'); }
+
+/* Class icon with name */
+.class-icon-with-name {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.class-icon-with-name .class-icon {
+    flex-shrink: 0;
+}
+
+.class-name {
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+/* Class color utilities */
+.text-deathknight { color: #C41F3B; }
+.text-druid { color: #FF7D0A; }
+.text-hunter { color: #ABD473; }
+.text-mage { color: #69CCF0; }
+.text-paladin { color: #F58CBA; }
+.text-priest { color: #FFFFFF; }
+.text-rogue { color: #FFF569; }
+.text-shaman { color: #0070DE; }
+.text-warlock { color: #9482C9; }
+.text-warrior { color: #C79C6E; }
+
+.bg-deathknight { background: #C41F3B; }
+.bg-druid { background: #FF7D0A; }
+.bg-hunter { background: #ABD473; }
+.bg-mage { background: #69CCF0; }
+.bg-paladin { background: #F58CBA; }
+.bg-priest { background: #FFFFFF; }
+.bg-rogue { background: #FFF569; }
+.bg-shaman { background: #0070DE; }
+.bg-warlock { background: #9482C9; }
+.bg-warrior { background: #C79C6E; }
+
+/* Class badge */
+.class-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.class-badge.deathknight { background: rgba(196, 31, 59, 0.2); color: #C41F3B; border: 1px solid #C41F3B; }
+.class-badge.druid { background: rgba(255, 125, 10, 0.2); color: #FF7D0A; border: 1px solid #FF7D0A; }
+.class-badge.hunter { background: rgba(171, 212, 115, 0.2); color: #ABD473; border: 1px solid #ABD473; }
+.class-badge.mage { background: rgba(105, 204, 240, 0.2); color: #69CCF0; border: 1px solid #69CCF0; }
+.class-badge.paladin { background: rgba(245, 140, 186, 0.2); color: #F58CBA; border: 1px solid #F58CBA; }
+.class-badge.priest { background: rgba(255, 255, 255, 0.2); color: #FFFFFF; border: 1px solid #FFFFFF; }
+.class-badge.rogue { background: rgba(255, 245, 105, 0.2); color: #FFF569; border: 1px solid #FFF569; }
+.class-badge.shaman { background: rgba(0, 112, 222, 0.2); color: #0070DE; border: 1px solid #0070DE; }
+.class-badge.warlock { background: rgba(148, 130, 201, 0.2); color: #9482C9; border: 1px solid #9482C9; }
+.class-badge.warrior { background: rgba(199, 156, 110, 0.2); color: #C79C6E; border: 1px solid #C79C6E; }
+
+/* Banner image styles for boss/raid pages */
+.boss-banner, .raid-banner {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px 12px 0 0;
+    margin: calc(-1 * var(--space-xl)) calc(-1 * var(--space-xl)) var(--space-lg);
+    border-bottom: 2px solid var(--border-color);
+}
+
+.boss-banner img, .raid-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.boss-banner-placeholder, .raid-banner-placeholder {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-primary) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    text-align: center;
+    padding: var(--space-xl);
+}
+
+.boss-banner-placeholder .icon,
+.raid-banner-placeholder .icon {
+    font-size: 4rem;
+    margin-bottom: var(--space-md);
+    opacity: 0.5;
+}
+
+.boss-banner-placeholder p,
+.raid-banner-placeholder p {
+    font-size: 1.1rem;
+    margin-bottom: var(--space-xs);
+    color: var(--text-secondary);
+}
+
+.boss-banner-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    padding: var(--space-xl) var(--space-lg) var(--space-md);
+}
+
+.boss-banner-overlay .raid-tag {
+    background: var(--wow-gold);
+    color: var(--bg-primary);
+    padding: var(--space-xs) var(--space-md);
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+    margin-bottom: var(--space-xs);
+}
+
+.boss-banner-overlay h2 {
+    color: white;
+    font-size: 1.5rem;
+    margin: var(--space-xs) 0 0;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.raid-banner-overlay .raid-bosses {
+    background: var(--wow-blue);
+    color: white;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: var(--space-xs);
+    display: inline-block;
+}
+
+/* Class icon for boss cards */
+.boss-card .class-icon-small {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    vertical-align: middle;
+    border: 2px solid var(--border-color);
+    margin-right: 8px;
+}
+
 /* Phase Spells with Phase Tags */
 .spell-phase-tag {
     display: inline-block;
