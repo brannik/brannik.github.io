@@ -4,14 +4,12 @@
     "class": "DEATHKNIGHT",
     "level": 80,
     "rank": "Guild Master",
-    "zone": "Icecrown Citadel",
-    "online": true,
     "publicNote": "Main Tank - Blood",
-    "officerNote": "Alts: Arthaspal (Paladin), Arthaspri (Priest)",
+    "officerNote": "Raid Leader - Main Tank",
     "isMain": true,
     "alts": [
-      { "name": "Arthaspal", "class": "PALADIN", "level": 80, "spec": "Holy" },
-      { "name": "Arthaspri", "class": "PRIEST", "level": 80, "spec": "Discipline" }
+      { "name": "Arthaspal", "class": "PALADIN", "level": 80, "rank": "Raider", "publicNote": "Holy Healer", "officerNote": "Main: Arthasdk" },
+      { "name": "Arthaspri", "class": "PRIEST", "level": 80, "rank": "Member", "publicNote": "Disc Priest", "officerNote": "Main: Arthasdk" }
     ]
   },
   {
@@ -19,13 +17,11 @@
     "class": "SHAMAN",
     "level": 80,
     "rank": "Officer",
-    "zone": "Dalaran",
-    "online": true,
     "publicNote": "Raid Leader - Ele/Resto",
-    "officerNote": "Alts: Thrallwar (Warrior)",
+    "officerNote": "Class Lead - Shaman",
     "isMain": true,
     "alts": [
-      { "name": "Thrallwar", "class": "WARRIOR", "level": 80, "spec": "Protection" }
+      { "name": "Thrallwar", "class": "WARRIOR", "level": 80, "rank": "Member", "publicNote": "Prot Tank", "officerNote": "Main: Thrallsham" }
     ]
   },
   {
@@ -33,10 +29,8 @@
     "class": "MAGE",
     "level": 80,
     "rank": "Raider",
-    "zone": "Ulduar",
-    "online": false,
     "publicNote": "Arcane/Fire DPS",
-    "officerNote": "",
+    "officerNote": "Core DPS - Mage",
     "isMain": true,
     "alts": []
   },
@@ -45,13 +39,11 @@
     "class": "HUNTER",
     "level": 80,
     "rank": "Raider",
-    "zone": "Trial of the Crusader",
-    "online": true,
     "publicNote": "Marksmanship DPS",
-    "officerNote": "Alts: Sylvadalock (Warlock)",
+    "officerNote": "Core DPS - Hunter",
     "isMain": true,
     "alts": [
-      { "name": "Sylvadalock", "class": "WARLOCK", "level": 80, "spec": "Affliction" }
+      { "name": "Sylvadalock", "class": "WARLOCK", "level": 80, "rank": "Member", "publicNote": "Affliction DPS", "officerNote": "Main: Sylvanashunt" }
     ]
   },
   {
@@ -59,10 +51,8 @@
     "class": "PALADIN",
     "level": 80,
     "rank": "Raider",
-    "zone": "Naxxramas",
-    "online": false,
     "publicNote": "Holy Healer",
-    "officerNote": "",
+    "officerNote": "Healer Lead",
     "isMain": true,
     "alts": []
   },
@@ -71,13 +61,11 @@
     "class": "ROGUE",
     "level": 80,
     "rank": "Raider",
-    "zone": "Ruby Sanctum",
-    "online": true,
     "publicNote": "Combat DPS",
-    "officerNote": "Alts: Illidandk (Death Knight)",
+    "officerNote": "Core DPS - Rogue",
     "isMain": true,
     "alts": [
-      { "name": "Illidandk", "class": "DEATHKNIGHT", "level": 80, "spec": "Unholy" }
+      { "name": "Illidandk", "class": "DEATHKNIGHT", "level": 80, "rank": "Member", "publicNote": "Unholy DPS", "officerNote": "Main: Illidanrog" }
     ]
   },
   {
@@ -85,10 +73,8 @@
     "class": "DRUID",
     "level": 80,
     "rank": "Raider",
-    "zone": "Obsidian Sanctum",
-    "online": false,
     "publicNote": "Resto/Feral",
-    "officerNote": "",
+    "officerNote": "Flex Healer/DPS",
     "isMain": true,
     "alts": []
   },
@@ -97,13 +83,11 @@
     "class": "WARLOCK",
     "level": 80,
     "rank": "Raider",
-    "zone": "Eye of Eternity",
-    "online": true,
     "publicNote": "Destruction DPS",
-    "officerNote": "Alts: Guldanpri (Priest)",
+    "officerNote": "Core DPS - Warlock",
     "isMain": true,
     "alts": [
-      { "name": "Guldanpri", "class": "PRIEST", "level": 80, "spec": "Shadow" }
+      { "name": "Guldanpri", "class": "PRIEST", "level": 80, "rank": "Member", "publicNote": "Shadow DPS", "officerNote": "Main: Guldanlock" }
     ]
   }
 ]

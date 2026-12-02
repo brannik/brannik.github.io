@@ -182,7 +182,7 @@ const I18n = {
     },
 
     // Add translation key to element
-    static addTranslation(element, key, isHtml = false) {
+    addTranslation(element, key, isHtml = false) {
         if (isHtml) {
             element.setAttribute('data-i18n-html', key);
         } else {
@@ -306,7 +306,25 @@ I18n.translations.en = {
         error: 'Error',
         success: 'Success',
         warning: 'Warning',
-        info: 'Info'
+        info: 'Info',
+        quickReference: 'Quick Reference',
+        raidLockouts: 'Raid Lockouts',
+        lockoutIccRs: 'ICC & RS: Separate 10/25 Normal & Heroic lockouts',
+        lockout1025: '10/25 Normal & Heroic share lockout',
+        lockoutNormalHeroic: 'Normal & Heroic share lockout',
+        lockoutVoA: 'VoA: 10/25 share lockout',
+        difficultyProgression: 'Difficulty Progression',
+        progEntry: 'Entry: Naxx 10/25, OS 10/25, EoE 10/25',
+        progIntermediate: 'Intermediate: Ulduar 10/25, ToC 10/25',
+        progGearCheck: 'Gear Check: ToC 25 Heroic, Ony 25',
+        progProgression: 'Progression: ICC 10/25 Normal',
+        progFinal: 'Final: ICC 25 Heroic, RS 10/25 Heroic',
+        keyMechanics: 'Key Mechanics per Raid',
+        mechIccBuff: 'ICC: Zone-wide buff (5-30%)',
+        mechUlduarHard: 'Ulduar: Hard modes via mechanics',
+        mechTocFaction: 'ToC: Faction Champions, Twins',
+        mechVehicle: 'Vehicle: Flame Leviathan, Gunship',
+        mechSarth3D: 'Sarth 3D: Three drakes up'
     },
 
     // Boss pages
@@ -448,7 +466,15 @@ I18n.translations.en = {
         collapseAll: 'Collapse All',
         searchPlaceholder: 'Search by name, class, or note...',
         totalMembers: 'Total Members',
-        lastUpdated: 'Last Updated'
+        lastUpdated: 'Last Updated',
+        uploadSuccess: 'Roster updated successfully!',
+        adminTitle: 'Admin: Upload Roster JSON',
+        adminDesc: 'Upload a JSON file exported from the guild roster addon.',
+        selectFile: 'Select JSON File',
+        dragDrop: 'Drag & drop or click to select',
+        preview: 'Preview',
+        confirmImport: 'Confirm Import',
+        cancel: 'Cancel'
     },
 
     // Footer
@@ -726,7 +752,15 @@ I18n.translations.bg = {
         collapseAll: 'Сгъни Всички',
         searchPlaceholder: 'Търси по име, клас или бележка...',
         totalMembers: 'Общо Членове',
-        lastUpdated: 'Последно Обновен'
+        lastUpdated: 'Последно Обновен',
+        uploadSuccess: 'Ростърът е успешно обновен!',
+        adminTitle: 'Админ: Качи Ростър JSON',
+        adminDesc: 'Качете JSON файл експортиран от аддона за гилдски ростър.',
+        selectFile: 'Изберете JSON файл',
+        dragDrop: 'Драг &.Drop или кликнете за избор',
+        preview: 'Преглед',
+        confirmImport: 'Потвърди Импорт',
+        cancel: 'Отказ'
     },
 
     // Footer

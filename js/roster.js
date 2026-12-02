@@ -11,9 +11,21 @@ class GuildRoster {
         this.currentFilter = 'all'; // 'all', 'mains', 'alts'
         this.searchQuery = '';
         this.expandedMains = new Set();
-        this.rosterFile = 'guild-roster.json'; // Default roster file
+        // Adjust path based on current page location
+        this.rosterFile = this.getRosterFilePath();
 
         this.init();
+    }
+
+    getRosterFilePath() {
+        // Check if we're in pages/guild/ subdirectory
+        const path = window.location.pathname;
+        if (path.includes('/pages/guild/')) {
+            return '../../guild-roster.json';
+        } else if (path.includes('/pages/')) {
+            return '../guild-roster.json';
+        }
+        return 'guild-roster.json';
     }
 
     async init() {
@@ -58,22 +70,6 @@ class GuildRoster {
 
     loadSampleData() {
         // Sample data structure matching the addon export format
-        // Expected JSON format from addon:
-        // [
-        //   {
-        //     "name": "CharacterName",
-        //     "class": "DEATHKNIGHT",
-        //     "level": 80,
-        //     "rank": "Guild Master",
-        //     "publicNote": "Main Tank",
-        //     "officerNote": "Alts: AltName1 (MAGE), AltName2 (PRIEST)",
-        //     "isMain": true,
-        //     "alts": [
-        //       { "name": "AltName1", "class": "MAGE", "level": 80 },
-        //       { "name": "AltName2", "class": "PRIEST", "level": 80 }
-        //     ]
-        //   }
-        // ]
         this.rosterData = [
             {
                 "name": "Arthasdk",
@@ -81,11 +77,11 @@ class GuildRoster {
                 "level": 80,
                 "rank": "Guild Master",
                 "publicNote": "Main Tank - Blood",
-                "officerNote": "Alts: Arthaspal (Paladin), Arthaspri (Priest)",
+                "officerNote": "Raid Leader - Main Tank",
                 "isMain": true,
                 "alts": [
-                    { "name": "Arthaspal", "class": "PALADIN", "level": 80 },
-                    { "name": "Arthaspri", "class": "PRIEST", "level": 80 }
+                    { "name": "Arthaspal", "class": "PALADIN", "level": 80, "rank": "Raider", "publicNote": "Holy Healer", "officerNote": "Main: Arthasdk" },
+                    { "name": "Arthaspri", "class": "PRIEST", "level": 80, "rank": "Member", "publicNote": "Disc Priest", "officerNote": "Main: Arthasdk" }
                 ]
             },
             {
@@ -94,10 +90,10 @@ class GuildRoster {
                 "level": 80,
                 "rank": "Officer",
                 "publicNote": "Raid Leader - Ele/Resto",
-                "officerNote": "Alts: Thrallwar (Warrior)",
+                "officerNote": "Class Lead - Shaman",
                 "isMain": true,
                 "alts": [
-                    { "name": "Thrallwar", "class": "WARRIOR", "level": 80 }
+                    { "name": "Thrallwar", "class": "WARRIOR", "level": 80, "rank": "Member", "publicNote": "Prot Tank", "officerNote": "Main: Thrallsham" }
                 ]
             },
             {
@@ -106,7 +102,7 @@ class GuildRoster {
                 "level": 80,
                 "rank": "Raider",
                 "publicNote": "Arcane/Fire DPS",
-                "officerNote": "",
+                "officerNote": "Core DPS - Mage",
                 "isMain": true,
                 "alts": []
             },
@@ -116,10 +112,10 @@ class GuildRoster {
                 "level": 80,
                 "rank": "Raider",
                 "publicNote": "Marksmanship DPS",
-                "officerNote": "Alts: Sylvadalock (Warlock)",
+                "officerNote": "Core DPS - Hunter",
                 "isMain": true,
                 "alts": [
-                    { "name": "Sylvadalock", "class": "WARLOCK", "level": 80 }
+                    { "name": "Sylvadalock", "class": "WARLOCK", "level": 80, "rank": "Member", "publicNote": "Affliction DPS", "officerNote": "Main: Sylvanashunt" }
                 ]
             },
             {
@@ -128,7 +124,7 @@ class GuildRoster {
                 "level": 80,
                 "rank": "Raider",
                 "publicNote": "Holy Healer",
-                "officerNote": "",
+                "officerNote": "Healer Lead",
                 "isMain": true,
                 "alts": []
             }
@@ -145,8 +141,10 @@ class GuildRoster {
             hour: '2-digit',
             minute: '2-digit'
         };
-        const formatted = now.toLocaleDateString(I18n.currentLang === 'bg' ? 'bg-BG' : 'en-US', options);
-        document.getElementById('last-updated').textContent = formatted;
+        const lang = I18n.currentLang === 'bg' ? 'bg-BG' : 'en-US';
+        const formatted = now.toLocaleDateString(lang, options);
+        const el = document.getElementById('last-updated');
+        if (el) el.textContent = formatted;
     }
 
     setupEventListeners() {
@@ -227,6 +225,12 @@ class GuildRoster {
                 }
             });
         }
+
+        // Language change - re-render
+        document.addEventListener('i18n:languageChanged', () => {
+            this.updateLastUpdated();
+            this.render();
+        });
     }
 
     handleJsonUpload(file) {
@@ -259,7 +263,7 @@ class GuildRoster {
             this.applyFilters();
             this.render();
             this.updateLastUpdated();
-            alert('Roster updated successfully!');
+            alert(I18n.t('guildRoster.uploadSuccess') || 'Roster updated successfully!');
         }
     }
 
@@ -286,7 +290,7 @@ class GuildRoster {
                     member.class,
                     member.publicNote,
                     member.officerNote,
-                    ...(member.alts || []).map(a => a.name + ' ' + a.class)
+                    ...(member.alts || []).map(a => a.name + ' ' + a.class + ' ' + a.publicNote + ' ' + a.officerNote)
                 ].join(' ').toLowerCase();
 
                 if (!searchable.includes(this.searchQuery)) return false;
@@ -373,6 +377,10 @@ class GuildRoster {
         const typeLabel = isMain ? I18n.t('guildRoster.mainCharacter') : I18n.t('guildRoster.alts');
         const typeClass = isMain ? 'type-main' : 'type-alt';
 
+        // For mains: show officerNote as-is
+        // For alts: officerNote already contains "Main: X" format
+        const officerNoteDisplay = this.escapeHtml(member.officerNote || '-');
+
         let html = `
             <tr class="main-row ${hasAlts ? 'has-alts' : ''} ${isMain ? '' : 'alt-row'}" data-name="${member.name}" style="cursor: ${hasAlts ? 'pointer' : 'default'};">
                 <td class="col-expand">
@@ -390,7 +398,7 @@ class GuildRoster {
                 <td class="col-rank">${this.escapeHtml(member.rank)}</td>
                 <td class="col-type"><span class="type-badge ${typeClass}">${typeLabel}</span></td>
                 <td class="col-note">${this.escapeHtml(member.publicNote || '-')}</td>
-                <td class="col-officer">${this.escapeHtml(member.officerNote || '-')}</td>
+                <td class="col-officer">${officerNoteDisplay}</td>
             </tr>
         `;
 
@@ -398,6 +406,10 @@ class GuildRoster {
         if (isMain && hasAlts && isExpanded) {
             member.alts.forEach(alt => {
                 const altInfo = this.getClassInfo(alt.class);
+                const altTypeLabel = I18n.t('guildRoster.alts');
+                const altTypeClass = 'type-alt';
+                const altOfficerNote = this.escapeHtml(alt.officerNote || '-');
+
                 html += `
                     <tr class="alt-row" style="background: var(--bg-tertiary);">
                         <td class="col-expand"></td>
@@ -409,10 +421,10 @@ class GuildRoster {
                             <span class="alt-label">↳ </span>${this.escapeHtml(alt.name)}
                         </td>
                         <td class="col-level">${alt.level || 80}</td>
-                        <td class="col-rank">Alt</td>
-                        <td class="col-type"><span class="type-badge type-alt">${I18n.t('guildRoster.alts')}</span></td>
-                        <td class="col-note">-</td>
-                        <td class="col-officer">${I18n.t('guildRoster.officerNote')}: ${this.escapeHtml(member.officerNote || '-')}</td>
+                        <td class="col-rank">${this.escapeHtml(alt.rank || 'Member')}</td>
+                        <td class="col-type"><span class="type-badge ${altTypeClass}">${altTypeLabel}</span></td>
+                        <td class="col-note">${this.escapeHtml(alt.publicNote || '-')}</td>
+                        <td class="col-officer">${altOfficerNote}</td>
                     </tr>
                 `;
             });
@@ -433,7 +445,6 @@ class GuildRoster {
     updateStats() {
         const mains = this.rosterData.filter(m => m.isMain === true);
         const total = mains.length;
-        // No online count since we don't track that
 
         document.getElementById('total-members').textContent = total;
     }
